@@ -2,6 +2,7 @@ import type { Credential, InProgress } from './types'
 import thmJrPentesterImg from '../assets/THM/THM_Jr_Pentester.png'
 import thmSecurityEngineerImg from '../assets/THM/THM_Security_Engineer.webp'
 import thmSocLevel1Img from '../assets/THM/THM_SOC_Level_1.webp'
+import thmAiSecurityImg from '../assets/THM/THM_AI_Security.webp'
 import thmDevSecOpsImg from '../assets/THM/THM_DevSecOps.webp'
 import thmSuperchargingAIImg from '../assets/THM/THM_Supercharging_AI.webp'
 import thmSEC1Img from '../assets/THM/THM - SEC1.png'
@@ -134,6 +135,33 @@ export const credentials: Credential[] = [
     images: [thmDevSecOpsImg],
     thumbPosition: 'center 21%',
     stack: ['CI/CD Security', 'SAST / DAST', 'Dependency Management', 'Container Security', 'Infrastructure as Code'],
+  },
+  {
+    // Enrolled on 2026-10-26, completed on 2026-11-26. Outline from TryHackMe's launch post (25 rooms, 5 modules) and AI security blog
+    // posts (THM pages block automated reads); certificate in C:\Users\Cyber\Documents\Certifications\THM.
+    id: 'thm-ai-security',
+    title: 'AI Security',
+    issuer: 'TryHackMe',
+    kind: 'learning-path',
+    tracks: ['cyber', 'ia'],
+    date: '2026-11-26',
+    level: 3,
+    // The certificate prints no ID: the profile link is the proof.
+    verifyUrl: 'https://tryhackme.com/p/JN13',
+    hours: 20, // 19 h 15 on the certificate
+    note: {
+      fr: 'Parcours de sécurité de l’IA (25 salles, 5 modules), côté attaque et défense. Il prépare à la certification AI1.',
+      en: 'AI security path (25 rooms, 5 modules), on both the attack and defence sides. It prepares for the AI1 certification.',
+    },
+    points: [
+      { label: { fr: 'Fondamentaux', en: 'Foundations' }, text: { fr: 'modèles, données et ingénierie de prompts', en: 'models, data and prompt engineering' } },
+      { label: { fr: 'Attaque', en: 'Attack' }, text: { fr: 'injection de prompt et failles des LLM, selon l’OWASP LLM Top 10', en: 'prompt injection and LLM flaws, following the OWASP LLM Top 10' } },
+      { label: { fr: 'Défense', en: 'Defence' }, text: { fr: 'modélisation des menaces, empoisonnement des données, chaîne d’approvisionnement des modèles', en: 'threat modelling, data poisoning, model supply chain' } },
+      { label: { fr: 'RAG', en: 'RAG' }, text: { fr: 'sécurité des systèmes de génération augmentée', en: 'securing retrieval-augmented systems' } },
+      { label: { fr: 'Investigation', en: 'Investigation' }, text: { fr: 'reconnaissance de systèmes d’IA, forensique', en: 'AI system reconnaissance, forensics' } },
+    ],
+    images: [thmAiSecurityImg],
+    stack: ['LLM Pentesting', 'Prompt Injection', 'OWASP LLM Top 10', 'MITRE ATLAS', 'RAG', 'AI Threat Modelling', 'AI Forensics'],
   },
   {
     id: 'thm-supercharging-pentesting-ai',
@@ -549,29 +577,6 @@ export const credentials: Credential[] = [
 ]
 
 export const inProgress: InProgress[] = [
-  {
-    // Enrolled on 2026-10-26. Outline from TryHackMe's launch post (25 rooms, 5 modules) and AI security blog
-    // posts (THM pages block automated reads); progress given by Jérémie.
-    id: 'thm-ai-security',
-    title: 'AI Security',
-    issuer: 'TryHackMe',
-    tracks: ['cyber', 'ia'],
-    progress: 0.3,
-    measuredAt: '2026-11-16',
-    verifyUrl: 'https://tryhackme.com/p/JN13',
-    note: {
-      fr: 'Parcours de sécurité de l’IA (25 salles, 5 modules), côté attaque et défense. Il prépare à la certification AI1.',
-      en: 'AI security path (25 rooms, 5 modules), on both the attack and defence sides. It prepares for the AI1 certification.',
-    },
-    points: [
-      { label: { fr: 'Fondamentaux', en: 'Foundations' }, text: { fr: 'modèles, données et ingénierie de prompts', en: 'models, data and prompt engineering' } },
-      { label: { fr: 'Attaque', en: 'Attack' }, text: { fr: 'injection de prompt et failles des LLM, selon l’OWASP LLM Top 10', en: 'prompt injection and LLM flaws, following the OWASP LLM Top 10' } },
-      { label: { fr: 'Défense', en: 'Defence' }, text: { fr: 'modélisation des menaces, empoisonnement des données, chaîne d’approvisionnement des modèles', en: 'threat modelling, data poisoning, model supply chain' } },
-      { label: { fr: 'RAG', en: 'RAG' }, text: { fr: 'sécurité des systèmes de génération augmentée', en: 'securing retrieval-augmented systems' } },
-      { label: { fr: 'Investigation', en: 'Investigation' }, text: { fr: 'reconnaissance de systèmes d’IA, forensique', en: 'AI system reconnaissance, forensics' } },
-    ],
-    stack: ['LLM Pentesting', 'Prompt Injection', 'OWASP LLM Top 10', 'MITRE ATLAS', 'RAG', 'AI Threat Modelling', 'AI Forensics'],
-  },
 ]
 
 const byTitle = (title: string) => credentials.find(c => c.title === title)

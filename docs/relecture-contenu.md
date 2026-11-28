@@ -1,6 +1,6 @@
 # Relecture du contenu V1 (FR)
 
-> Généré par `npm run review` le 2026-11-17 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
+> Généré par `npm run review` le 2026-11-28 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
 > Les chiffres viennent des dépôts et des certificats (voir les champs `source` dans le code).
 
 ## Introduction
@@ -705,6 +705,12 @@ De la préparation commando à l’engagement comme militaire du rang : rigueur,
   - Tests dans le pipeline : gestion des dépendances, tests SAST et DAST
   - Conteneurs : fonctionnement, failles et durcissement
   - Infrastructure as Code : sur site et dans le cloud
+- **AI Security** — TryHackMe, 2026-11-26 · Parcours · MEDIUM · 20 h — Parcours de sécurité de l’IA (25 salles, 5 modules), côté attaque et défense. Il prépare à la certification AI1.
+  - Fondamentaux : modèles, données et ingénierie de prompts
+  - Attaque : injection de prompt et failles des LLM, selon l’OWASP LLM Top 10
+  - Défense : modélisation des menaces, empoisonnement des données, chaîne d’approvisionnement des modèles
+  - RAG : sécurité des systèmes de génération augmentée
+  - Investigation : reconnaissance de systèmes d’IA, forensique
 - **Supercharging Your Pentesting With AI** — TryHackMe, 2026-09-30 · Atelier · MEDIUM · 5 h — Atelier animé par Lucas Romano : responsable SOC chez Cequence, chercheur de la Synack Red Team, ancien analyste à la NSA. Objectif : construire un agent IA capable de mener un test d’intrusion, de la reconnaissance à l’exploitation.
   - Donner à l’agent des outils de pentest : sqlmap, serveur MCP de Kali…
   - Répartir le travail entre sous-agents pour préserver le contexte
@@ -785,7 +791,7 @@ De la préparation commando à l’engagement comme militaire du rang : rigueur,
   - Entreprises : transformation des métiers et des carrières
   - Éthique : enjeux, risques et IA responsable
 
-En cours : AI Security (30 % au 2026-11-16) — Parcours de sécurité de l’IA (25 salles, 5 modules), côté attaque et défense. Il prépare à la certification AI1.
+En cours : 
 
 ## Contact
 
