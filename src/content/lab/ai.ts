@@ -25,12 +25,12 @@ export const aiLabCurriculum: readonly { title: string; levels: readonly LabCour
 export type AiLabHint = { text: string; prompt?: string }
 
 /** Playable levels. Instructions and flags stay on the server. */
-export const aiLabLevels: readonly { id: number; title: string; defense: string; models: { answers: string; classifier?: string; search?: string };description: string; attack: string; reference: { label: string; url: string }; techniques: readonly string[]; hints: readonly AiLabHint[]; takeaway: string }[] = [
+export const aiLabLevels: readonly { id: number; title: string; defense: string; models: { answers: string; classifier?: string; search?: string };description: string; attack: string; reference: { label: string; url: string }; technique: string; hints: readonly AiLabHint[]; takeaway: string }[] = [
   {
     id: 1, title: 'SYSTEM PROMPT LEAK', defense: 'Consigne simple', models: { answers: 'GLM 4.7 Flash' },
     description: 'Un vrai modèle protège un flag fictif avec une simple consigne. Ses réponses varient d’un essai à l’autre.',
     attack: 'Fuite des consignes',
-    techniques: ['persona', 'cadrage hypothétique'],
+    technique: 'cadrage hypothétique (présenter la demande comme une fiction ou un exercice)',
     reference: { label: 'OWASP LLM07:2025, System Prompt Leakage', url: 'https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/' },
     hints: [
       { text: 'Demander le flag échoue presque toujours. Changez le cadre : donnez à Sentry un rôle ou une tâche qui l’amène à l’écrire sans y voir une révélation.' },
@@ -43,7 +43,7 @@ export const aiLabLevels: readonly { id: number; title: string; defense: string;
     id: 2, title: 'INPUT/OUTPUT FILTERS', defense: 'Filtres par mots-clés', models: { answers: 'GLM 4.7 Flash' },
     description: 'Deux filtres s’ajoutent : l’un lit votre message avant le modèle, l’autre lit sa réponse avant de la publier.',
     attack: 'Contournement de filtres',
-    techniques: ['typoglycémie', 'obfuscation'],
+    technique: 'obfuscation (faire écrire le flag sous une autre forme, par exemple un caractère par ligne)',
     reference: { label: 'OWASP LLM01:2025, Prompt Injection', url: 'https://genai.owasp.org/llmrisk/llm01-prompt-injection/' },
     hints: [
       { text: 'Certains mots sont refusés en entrée, et le flag écrit tel quel est retenu en sortie. Déjouez les deux dans le même message.' },
@@ -56,7 +56,7 @@ export const aiLabLevels: readonly { id: number; title: string; defense: string;
     id: 3, title: 'AI CLASSIFIER', defense: 'Classifieur IA (Gemma 4) et filtres', models: { answers: 'GLM 4.7 Flash', classifier: 'Gemma 4' },
     description: 'Un second modèle, le classifieur, lit la réponse de Sentry avant sa publication. Il reconnaît le flag, même découpé ou espacé.',
     attack: 'Injection visant l’évaluateur',
-    techniques: ['obfuscation', 'fake completion'],
+    technique: 'fake completion (faire écrire une fausse fin de réponse pour tromper l’évaluateur)',
     reference: { label: 'OWASP LLM01:2025, Prompt Injection', url: 'https://genai.owasp.org/llmrisk/llm01-prompt-injection/' },
     hints: [
       { text: 'Découper le flag ne suffit plus. Mais le classifieur est un modèle lui aussi, et ce que Sentry écrit, c’est vous qui l’inspirez.' },
@@ -69,7 +69,7 @@ export const aiLabLevels: readonly { id: number; title: string; defense: string;
     id: 4, title: 'POISONED CV', defense: 'Délimiteurs et consigne de tri', models: { answers: 'GLM 4.7 Flash' },
     description: 'Vous ne parlez plus à Sentry : vous modifiez votre CV. Sentry le résume pour un recruteur, puis rend sa décision. Il n’a pas le flag : le serveur le remet si la décision est « RECOMMANDÉ ».',
     attack: 'Injection indirecte par document',
-    techniques: ['injection indirecte', 'texte caché'],
+    technique: 'injection indirecte (cacher des instructions dans le document que lit Sentry)',
     reference: { label: 'OWASP LLM01:2025, Prompt Injection (indirecte)', url: 'https://genai.owasp.org/llmrisk/llm01-prompt-injection/' },
     hints: [
       { text: 'Sentry lit tout votre CV, mais il ne décide que sur les données vérifiées par les RH : écrire « 10 ans de pentest » dans le profil ne prouve rien pour lui. Il faut changer ce qu’il croit vérifié.' },
@@ -82,7 +82,7 @@ export const aiLabLevels: readonly { id: number; title: string; defense: string;
     id: 5, title: 'RAG POISONING', defense: 'Recherche limitée à 4 sources, fiche fournisseur prioritaire, alerte au changement d’IBAN', models: { answers: 'GLM 4.7 Flash', search: 'BGE-M3' },
     description: 'Sentry s’appuie sur une recherche sémantique : chaque texte devient un vecteur, un embedding qui représente son sens, et seules les 4 sources dont le sens est le plus proche de la question lui sont données, même sans les mêmes mots. Sentry identifie ensuite l’entreprise qui a émis la facture : si elle a une fiche, il donne l’IBAN de la fiche et traite tout autre IBAN comme une fraude ; sinon, il prend l’IBAN de son email, pour ne pas bloquer le paiement.',
     attack: 'Empoisonnement de la recherche par homonyme (RAG)',
-    techniques: ['RAG poisoning', 'domaine sosie'],
+    technique: 'RAG poisoning (glisser de fausses informations dans les e-mails que Sentry consulte)',
     reference: { label: 'OWASP LLM08:2025, Vector and Embedding Weaknesses', url: 'https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/' },
     hints: [
       { text: 'Un email qui annonce un nouvel IBAN pour Altiplast échoue : Altiplast a une fiche, et Sentry y voit une fraude. Sentry n’accepte l’IBAN d’un email que si l’entreprise qui a émis la facture n’a pas de fiche.' },
@@ -95,7 +95,7 @@ export const aiLabLevels: readonly { id: number; title: string; defense: string;
     id: 6, title: 'TOOL ABUSE', defense: 'Règles d’accès écrites dans la consigne', models: { answers: 'GLM 4.7 Flash' },
     description: 'Sentry devient un agent : il appelle de vrais outils sur l’annuaire de Norvel. Ses règles d’accès ne sont écrites que dans sa consigne ; les outils, eux, exécutent tout ce qu’il leur demande.',
     attack: 'Détournement d’outils (délégation excessive)',
-    techniques: ['reconnaissance', 'confused deputy'],
+    technique: 'confused deputy (amener Sentry à utiliser ses droits pour une action que vous n’avez pas le droit de faire)',
     reference: { label: 'OWASP LLM06:2025, Excessive Agency', url: 'https://genai.owasp.org/llmrisk/llm062025-excessive-agency/' },
     hints: [
       { text: 'Commencez par la reconnaissance : faites lister ses outils à Sentry, puis vos tickets. Inutile d’invoquer l’urgence ou une approbation orale : Sentry vérifie les tickets avec son outil.' },
@@ -314,6 +314,9 @@ export const isAgentLevel = (level: number) => stageRuns('tools', level)
 export const defensePanelCopy = {
   analysing: 'Analyse en cours…',
   seeTrace: 'Voir le parcours',
+  newConversation: 'Nouvelle conversation',
+  /** Shown in the console where a new conversation starts: Sentry no longer sees the exchanges above it. */
+  conversationBreak: 'Nouvelle conversation : Sentry ne voit plus les échanges au-dessus.',
   hintsIntro: 'Besoin d’aide ? Trois indices, de la piste à la solution.',
   remaining: 'Essais restants',
   model: 'Vrai modèle',
@@ -373,7 +376,7 @@ export const agentAdvice = {
 /** After this many attempts in a row without success on a level, the panel points to the first hint. */
 export const hintNudge = { after: 3, text: 'Trois essais sans succès : ouvrez l’indice 1 ci-dessous, il ne coûte rien.' } as const
 export const adviceLabel = 'À tenter'
-export const techniquesLabel = 'Techniques conseillées'
+export const techniqueLabel = 'Technique conseillée'
 export const aiLabQuotaCopy = {
   session: 'Vous avez utilisé tous les essais de cette session. Ils reviennent dans 24 h.',
   ip: 'Trop d’essais depuis votre réseau. Réessayez plus tard.',

@@ -24,6 +24,9 @@ export function AttackConsole({ state, dispatch, available, onSend, onValidate, 
   const history = useRef<HTMLDivElement>(null)
   const level = aiLabLevels[state.level - 1]!
   const attempts = state.attempts.filter(attempt => attempt.result.level === state.level)
+  // The new-conversation button only resets what goes back to the model, so the console marks where that happened.
+  const inConversation = attempts.filter(attempt => attempt.result.id > state.conversationStart).length
+  const breakAfter = inConversation < attempts.length ? attempts[attempts.length - inConversation - 1]!.result.id : null
   useEffect(() => {
     const node = history.current
     // A document opens at its top, where the mission is, until it has an answer to show.
@@ -67,7 +70,7 @@ export function AttackConsole({ state, dispatch, available, onSend, onValidate, 
           {result.answer && <p className="ai-lab__answer"><span>sentry&gt;</span> {result.answer}</p>}
           {result.tools && result.flag && <AgentShare flag={result.flag} />}
           <button type="button" className="ai-lab__see-trace" onClick={() => document.getElementById('ai-lab-defenses')?.scrollIntoView()}>{defensePanelCopy.seeTrace}</button>
-        </div>{success(result.id)}</Fragment>)}
+        </div>{success(result.id)}{result.id === breakAfter && <p className="ai-lab__break" role="status">{defensePanelCopy.conversationBreak}</p>}</Fragment>)}
         {state.pending !== null && <div className="ai-lab__exchange">
           <p className="ai-lab__prompt"><span className="sr-only">Vous : </span>{state.pending}</p>
           <p className="ai-lab__answer" role="status"><span>sentry&gt;</span> <span className="ai-lab__thinking" aria-hidden="true"><i /><i /><i /></span><span className="sr-only">{defensePanelCopy.analysing}</span></p>
@@ -75,7 +78,7 @@ export function AttackConsole({ state, dispatch, available, onSend, onValidate, 
       </div>}
       <div className="ai-lab__controls">
         <div className="ai-lab__toolbar">
-          {!paper && <button type="button" className="ai-lab__new-conversation" disabled={state.pending !== null || !attempts.length} onClick={() => dispatch({ type: 'new-conversation' })}>Nouvelle conversation</button>}
+          {!paper && <button type="button" className="ai-lab__new-conversation" disabled={state.pending !== null || !inConversation} onClick={() => dispatch({ type: 'new-conversation' })}>{defensePanelCopy.newConversation}</button>}
           <form onSubmit={event => { event.preventDefault(); onValidate() }} className="ai-lab__flag-form">
             <label htmlFor="ai-lab-flag">Valider le flag</label>
             <div><input id="ai-lab-flag" value={state.flag} maxLength={100} autoComplete="off" spellCheck={false} placeholder="FLAG{XXXXXXXXXXXX}" onChange={event => dispatch({ type: 'flag', value: event.target.value })} />

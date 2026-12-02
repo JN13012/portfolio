@@ -58,6 +58,8 @@
 .ai-lab__success p + p { margin-top: .25rem; }
 .ai-lab__empty { color: #71717a; margin-top: 1rem !important; }
 .ai-lab__exchange { margin-top: 1.5rem; }
+.ai-lab__break { display: flex; align-items: center; gap: .75rem; margin-top: 1.5rem; color: #7dd3fc; font-size: 11px; font-style: italic; }
+.ai-lab__break::before, .ai-lab__break::after { content: ''; flex: 1; border-top: 1px dashed rgb(56 189 248 / .35); }
 /* Like a chat: the visitor's message on the right, Sentry's answer on the left. */
 .ai-lab__history .ai-lab__prompt { width: fit-content; max-width: 85%; margin-left: auto; padding: .4rem .7rem; border-radius: 6px; background: #ffffff12; color: #f4f4f5; }
 .ai-lab__result-label { font-size: 10px; color: #a5c9e8; letter-spacing: .02em; margin-top: .55rem !important; }
