@@ -157,7 +157,16 @@ Créer une ressource distante (binding, base D1) demande l’accord de Jérémie
 
 - [ ] Ouvrir en production les réponses préparées, une fois validées par Jérémie.
 - [ ] Chapitres audio Parcours et Alternance.
-- [ ] Questions libres, à décider après le retour d’expérience du Lab IA.
+- **Questions libres**, à ouvrir après le retour d’expérience du Lab IA. Conception dans
+  [`conception-assistant.md`](conception-assistant.md) (8 décembre) :
+  - [x] Écrire le document de conception.
+  - [ ] Valider les décisions proposées (modèle, quotas, journaux, mention publique).
+  - [ ] Corpus généré depuis `src/content` et ses tests.
+  - [ ] Module commun `server/ai/`, sans changement de comportement du Lab.
+  - [ ] Route `/api/assistant` sur la préversion, tests avec modèle simulé.
+  - [ ] Banc de test sur le vrai modèle, résultats dans le document.
+  - [ ] Branchement du chat, puis du réseau du Hero.
+  - [ ] Contrôle sécurité, puis mise en production quand Jérémie le décide.
 
 **Terminé quand** le chat ne répond plus « revenez plus tard ».
 

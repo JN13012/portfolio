@@ -21,6 +21,7 @@ Voir [l’architecture actuelle](architecture.md). L’ordre de réalisation est
 - Sur le hero, le réseau montre le chemin réel de la réponse : la question entre, les nœuds « sources » (les sections retrouvées) s'allument, la réponse sort. Les nœuds illustrent les sources ; la navigation reste dans la barre et les liens du chat.
 - Sur les autres sections, une version miniature du réseau est animée en haut du panneau.
 - C'est le mode « recruteur » : sérieux, protégé contre les détournements.
+- Conception détaillée : [questions libres de Sentry](conception-assistant.md).
 
 ### 3. Lab IA « Red-team Sentry »
 
