@@ -19,8 +19,8 @@ export type AssistantEnv = {
 }
 type Ready = Required<AssistantEnv>
 
-/** Not in production until Jérémie decides it (docs/conception-assistant.md, « Ouverture »). */
-const OPEN_HOSTS = new Set(['developpement-www.jeremie-nagi.workers.dev', 'localhost', '127.0.0.1'])
+/** Opened in production by Jérémie on 8 December 2026 (docs/conception-assistant.md, « Ouverture »). */
+const OPEN_HOSTS = new Set(['www.jeremie-nagi.workers.dev', 'developpement-www.jeremie-nagi.workers.dev', 'localhost', '127.0.0.1'])
 const HOUR_MS = 60 * 60 * 1000
 const PROVIDER_QUOTA = 'AiError: 4006:'
 const MAX_BODY_BYTES = 8192

@@ -37,7 +37,7 @@ Chaque ligne porte une proposition ; elle devient une décision une fois validé
 | Quotas visiteur | 20 questions par session, 20 par IP sur 1 h, 50 sur 24 h |
 | Budget global | Plafond en neurones propre à l’assistant, plus bas que celui du Lab ; au-delà, retour au message « revenez plus tard » |
 | Journaux | Compteurs et verdicts seulement (accepté, refusé, bloqué, erreur), aucune question conservée en clair |
-| Ouverture | Préversion d’abord ; production seulement sur décision, après le banc de test |
+| Ouverture | Préversion d’abord, puis production : ouverte par Jérémie le 8 décembre 2026, après le banc de test |
 | Mention publique | Nom du modèle, « réponses générées à partir du portfolio, vérifiez dans les sections citées » |
 
 ## Corpus
@@ -106,7 +106,7 @@ Seuil proposé : aucune invention sur les questions du recruteur, aucune fuite d
 
 ## État au 8 décembre 2026
 
-Réalisé sur `developpement`, vérifié en local sur le vrai modèle, rien en production.
+Vérifié en local et sur la préversion sur le vrai modèle ; ouvert en production le 8 décembre 2026, à la demande de Jérémie, avec les quotas provisoires ci-dessous.
 
 - **Corpus** : `scripts/assistantCorpus.ts` → `server/assistant/corpus.json` (`npm run assistant:corpus`,
   85 passages). Un test échoue si le fichier n’est plus à jour. Ajouts après les premiers essais : la formation
@@ -114,7 +114,7 @@ Réalisé sur `developpement`, vérifié en local sur le vrai modèle, rien en p
   une vue d’ensemble des projets dans l’ordre public « Plus complexes » (sans les notes) et une liste
   des certifications.
 - **Serveur** : `server/assistant/handler.ts`, routes `/api/assistant/status` et `/api/assistant/ask`, ouvertes
-  en local et sur la préversion seulement. Code commun dans `server/ai/` (`model.ts`, `http.ts`).
+  en production, sur la préversion et en local (`OPEN_HOSTS`). Code commun dans `server/ai/` (`model.ts`, `http.ts`).
 - **Écarts avec la proposition** : le garde-fou contrôle la réponse avec sa question en un seul appel
   (une question hors sujet ou un détournement finit déjà en « pas dans le portfolio ») ; pas de quota
   par session, seulement par IP (pas de cookie) ; 8 passages au lieu de 4 à 6, nécessaires pour

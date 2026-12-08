@@ -167,7 +167,8 @@ Créer une ressource distante (binding, base D1) demande l’accord de Jérémie
   - [x] Branchement du chat et du réseau du Hero, vérifié en local sur le vrai modèle (8 décembre).
   - [x] Migration `0003_assistant.sql` sur la base distante, à la demande de Jérémie ; Sentry répond sur la préversion (8 décembre).
   - [x] Banc de test de 35 questions sur le vrai modèle, deux passages, résultats dans le document (8 décembre).
-  - [ ] Contrôle sécurité, puis mise en production quand Jérémie le décide.
+  - [x] Mise en production le 8 décembre 2026, à la demande de Jérémie, avec les quotas provisoires.
+  - [ ] Valider les quotas après une semaine de vrais usages (compteurs de `assistant_budget_hours`).
 
 **Terminé quand** le chat ne répond plus « revenez plus tard ».
 

@@ -1,9 +1,9 @@
 # Feuille de route IA
 
-État au 30 octobre 2026 : Sentry est la mascotte du portfolio ; son chat public affiche
-un message de conception. Les fiches préparées restent dans l’aperçu de développement.
+État au 8 décembre 2026 : Sentry est la mascotte du portfolio ; son chat public répond aux questions
+libres sur un vrai modèle, à partir du portfolio et avec ses sources. Les fiches préparées restent dans l’aperçu de développement.
 La présentation vocale préenregistrée est intégrée pour les chapitres Intro, Fraude, Profil et Projets.
-Les questions libres, les autres chapitres et la suite du Lab IA restent à développer.
+Les autres chapitres, la mini-version du réseau hors du Hero et la suite du Lab IA restent à développer.
 Voir [l’architecture actuelle](architecture.md). L’ordre de réalisation est dans le [plan de travail](plan-travail.md).
 
 ## Les trois fonctionnalités

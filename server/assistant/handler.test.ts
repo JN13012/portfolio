@@ -75,8 +75,8 @@ describe('Assistant corpus', () => {
 })
 
 describe('Assistant API', () => {
-  it('is open on the preview and locally only, and refuses cross-site requests before any work', async () => {
-    expect((await post('status', {}, {}, 'https://www.jeremie-nagi.workers.dev')).status).toBe(404)
+  it('is open on the site, the preview and locally only, and refuses cross-site requests before any work', async () => {
+    expect(await post('status', {}, {}, 'https://www.jeremie-nagi.workers.dev')).toMatchObject({ status: 200, body: { available: true } })
     expect((await post('status', {}, {}, 'https://jeremie-nagi.com')).status).toBe(404)
     expect((await post('ask', { question: 'x' }, { Origin: 'https://evil.test' })).status).toBe(403)
     expect((await post('ask', { question: 'x' }, { 'Sec-Fetch-Site': 'cross-site' })).status).toBe(403)
