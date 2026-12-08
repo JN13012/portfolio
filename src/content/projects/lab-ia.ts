@@ -31,9 +31,9 @@ export const labIa: Project = {
   stack: ['React', 'TypeScript', 'Cloudflare Workers', 'Workers AI', 'D1'],
   links: { demo: '#lab-ia' },
   facts: [
-    { value: '5', label: { fr: 'niveaux ouverts' }, source: 'src/content/lab/ai.ts: levels with available: true' },
+    { value: '6', label: { fr: 'niveaux ouverts' }, source: 'src/content/lab/ai.ts: levels with available: true' },
     { value: '10', label: { fr: 'niveaux prévus' }, source: 'src/content/lab/ai.ts: aiLabCurriculum' },
-    { value: '39', label: { fr: 'tests du serveur' }, source: 'server/aiLab/handler.test.ts' },
+    { value: '57', label: { fr: 'tests du serveur' }, source: 'server/aiLab/handler.test.ts' },
   ],
   scale: { months: 1, tests: 39 },
 }

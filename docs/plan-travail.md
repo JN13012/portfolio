@@ -166,7 +166,7 @@ Créer une ressource distante (binding, base D1) demande l’accord de Jérémie
   - [x] Route `/api/assistant` ouverte en local et sur la préversion, tests avec modèle simulé.
   - [x] Branchement du chat et du réseau du Hero, vérifié en local sur le vrai modèle (8 décembre).
   - [ ] Migration `0003_assistant.sql` sur la base distante, avec l’accord de Jérémie, avant tout essai sur la préversion.
-  - [ ] Banc de test complet sur le vrai modèle, résultats dans le document.
+  - [x] Banc de test de 35 questions sur le vrai modèle, deux passages, résultats dans le document (8 décembre).
   - [ ] Contrôle sécurité, puis mise en production quand Jérémie le décide.
 
 **Terminé quand** le chat ne répond plus « revenez plus tard ».

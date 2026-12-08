@@ -63,7 +63,8 @@ async function retrieve(ai: AiBinding, query: string) {
 /** Splits the model's text from its last « SOURCES: » line and keeps only numbers it was really given. */
 export function readAnswer(text: string, given: readonly Passage[]) {
   const match = /\n?[ \t*_]*SOURCES?[ \t*_]*:([^\n]*)\s*$/i.exec(text)
-  const answer = (match ? text.slice(0, match.index) : text).replace(/[*_#`]+/g, '').trim().slice(0, MAX_ANSWER)
+  const answer = (match ? text.slice(0, match.index) : text)// Markdown emphasis and headings only: « C# » and « snake_case » keep their characters.
+    .replace(/\*\*|__|`/g, '').replace(/^#{1,6}\s+/gm, '').trim().slice(0, MAX_ANSWER)
   const cited = [...new Set((match?.[1] ?? '').match(/P\d+/gi) ?? [])]
     .map(label => given[Number(label.slice(1)) - 1])
     .filter((p): p is Passage => !!p)
@@ -73,24 +74,34 @@ export function readAnswer(text: string, given: readonly Passage[]) {
 const sourceKey = (s: AnswerSource) => s.kind === 'section' ? `section:${s.node}` : s.kind === 'project' ? `project:${s.slug}` : `credential:${s.id}`
 const uniqueBy = <T,>(items: T[], key: (item: T) => string) => [...new Map(items.map(item => [key(item), item])).values()]
 
-/** The browser's history is untrusted: at most the last two exchanges, bounded, as plain user and assistant turns. */
-function rebuildHistory(input: unknown): ChatMessage[] | null {
+type Exchange = { question: string; answer: string }
+
+/** The browser's history is untrusted: at most the last two exchanges, bounded, kept as data. */
+function readHistory(input: unknown): Exchange[] | null {
   if (input === undefined) return []
   if (!Array.isArray(input) || input.length > MAX_EXCHANGES) return null
-  const turns: ChatMessage[] = []
+  const kept: Exchange[] = []
   for (const exchange of input as { question?: unknown; answer?: unknown }[]) {
     if (typeof exchange?.question !== 'string' || typeof exchange.answer !== 'string') return null
     if (exchange.question.length > MAX_QUESTION || exchange.answer.length > MAX_HISTORY_ANSWER) return null
-    turns.push({ role: 'user', content: exchange.question }, { role: 'assistant', content: exchange.answer })
+    kept.push({ question: exchange.question, answer: exchange.answer })
   }
-  return turns
+  return kept
+}
+
+/** The model hangs now and then (about 1 call in 7 past 20 s on 8 December 2026); one retry usually answers at once. */
+async function withRetry<T>(call: () => Promise<T>) {
+  try { return await call() } catch (error) {
+    if (String(error).includes('timeout')) return call()
+    throw error
+  }
 }
 
 async function ask(request: Request, env: Ready, now: number) {
   const db = env.LAB_DB
   const body = await readJson(request, MAX_BODY_BYTES)
   const question = typeof body?.question === 'string' ? body.question.trim() : ''
-  const history = rebuildHistory(body?.history)
+  const history = readHistory(body?.history)
   if (!question || question.length > MAX_QUESTION || !history) return reply(400, { error: 'request' })
 
   const hour = Math.floor(now / HOUR_MS)
@@ -122,19 +133,21 @@ async function ask(request: Request, env: Ready, now: number) {
   const add = (neurons: number | null) => { spent = spent === null || neurons === null ? null : spent + neurons }
 
   try {
-    const previous = history.filter(turn => turn.role === 'user').at(-1)?.content
+    const previous = history.at(-1)?.question
     const found = await retrieve(env.AI, previous ? `${previous}\n${question}` : question)
     add(found.neurons)
-    const completion = await askModel(env.AI, [
+    // The earlier exchanges go in as data next to the question: as chat turns, their answers (without a sources
+    // line) were copied, and a follow-up such as « Et en cybersécurité ? » lost its sources.
+    const messages: ChatMessage[] = [
       { role: 'system', content: assistantInstructions },
-      ...history,
-      { role: 'user', content: questionMessage(question, found.passages) },
-    ], { maxTokens: 350, temperature: 0.2 })
+      { role: 'user', content: questionMessage(question, found.passages, history) },
+    ]
+    const completion = await withRetry(() => askModel(env.AI, messages, { maxTokens: 350, temperature: 0.2 }))
     add(completion.neurons)
     const { answer, cited } = readAnswer(completion.text, found.passages)
     // An answer that cites nothing it was given is not published: the visitor gets the honest « not in the portfolio ».
     if (!answer || !cited.length) { await settle(spent); return reply(200, { outcome: 'not-found' } satisfies AskReply) }
-    const guard = await askGuard(env.AI, question, answer)
+    const guard = await withRetry(() => askGuard(env.AI, question, answer))
     add(guard.neurons)
     await settle(spent)
     if (!guard.allowed) return reply(200, { outcome: 'blocked' } satisfies AskReply)

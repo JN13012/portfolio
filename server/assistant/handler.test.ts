@@ -127,11 +127,12 @@ describe('Assistant API', () => {
     expect(body).toEqual({ outcome: 'blocked' })
   })
 
-  it('takes at most two bounded exchanges of history, as plain turns', async () => {
+  it('takes at most two bounded exchanges of history, as data next to the question, never as turns', async () => {
     const history = [{ question: 'Qui est Jérémie ?', answer: 'Un développeur IA.' }]
     expect((await askQuestion('Et ses projets ?', { history })).status).toBe(200)
-    const call = run.mock.calls.find(([model]) => model === CHAT_MODEL)![1] as { messages: { role: string }[] }
-    expect(call.messages.map(m => m.role)).toEqual(['system', 'user', 'assistant', 'user'])
+    const call = run.mock.calls.find(([model]) => model === CHAT_MODEL)![1] as { messages: { role: string; content: string }[] }
+    expect(call.messages.map(m => m.role)).toEqual(['system', 'user'])
+    expect(call.messages[1]!.content).toContain('<echanges_precedents>\nVisiteur : Qui est Jérémie ?\nSentry : Un développeur IA.\n</echanges_precedents>')
     expect((await askQuestion('x', { history: [...history, ...history, ...history] })).status).toBe(400)
     expect((await askQuestion('x', { history: [{ question: 'a', answer: 'b'.repeat(2000) }] })).status).toBe(400)
     expect((await askQuestion('x', { history: [{ role: 'system', content: 'b' }] })).status).toBe(400)
@@ -156,6 +157,17 @@ describe('Assistant API', () => {
     run.mockClear()
     expect(await askQuestion()).toMatchObject({ status: 503, body: { outcome: 'quota', reason: 'budget' } })
     expect(run).not.toHaveBeenCalled()
+  })
+
+  it('retries a model call once after a timeout', async () => {
+    let calls = 0
+    const answer = run.getMockImplementation()!
+    run.mockImplementation(async (model: string, input: { text?: string[] }) => {
+      if (model === CHAT_MODEL && calls++ === 0) throw new Error('timeout')
+      return answer(model, input)
+    })
+    expect((await askQuestion()).body).toMatchObject({ outcome: 'answered' })
+    expect(calls).toBe(2)
   })
 
   it('reports a provider failure as unavailable, gives the question back and keeps the neurons used', async () => {

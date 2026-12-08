@@ -109,7 +109,7 @@ Seuil proposé : aucune invention sur les questions du recruteur, aucune fuite d
 Réalisé sur `developpement`, vérifié en local sur le vrai modèle, rien en production.
 
 - **Corpus** : `scripts/assistantCorpus.ts` → `server/assistant/corpus.json` (`npm run assistant:corpus`,
-  84 passages). Un test échoue si le fichier n’est plus à jour. Ajouts après les premiers essais : la formation
+  85 passages). Un test échoue si le fichier n’est plus à jour. Ajouts après les premiers essais : la formation
   « en cours » dans le passage du profil (le modèle lisait « Master of Science » comme un diplôme obtenu),
   une vue d’ensemble des projets dans l’ordre public « Plus complexes » (sans les notes) et une liste
   des certifications.
@@ -123,10 +123,22 @@ Réalisé sur `developpement`, vérifié en local sur le vrai modèle, rien en p
   50 sur 24 h ; budget de 600 neurones par heure et 2 000 sur 24 h.
 - **Client** : le chat demande `/status` à son ouverture ; « En ligne », la saisie et la mention du modèle
   n’apparaissent que si le serveur répond. Ailleurs, le message « en cours de conception » reste.
-- **Premiers essais réels** (une quinzaine) : réponses justes et sourcées sur le profil, les langues,
-  la disponibilité, les projets et les certifications ; salaire, recette et demande des instructions
-  refusés (« pas dans le portfolio »). Limite vue : « a-t-il travaillé en entreprise ? » cite la mécanique
-  mais pas encore ULIT. À mesurer dans le banc de test.
+- **Banc de test** (`scripts/assistant-bench.mjs`, 35 questions, vrai modèle, 8 décembre) :
+  - 1er passage : 5 erreurs. Âge inventé (« 22 ans », lu dans « FR 22 ans » des pays), formation actuelle
+    absente, ULIT absent de « a-t-il travaillé en entreprise ? », « C# » devenu « C » (le nettoyage
+    du Markdown retirait le `#`), qualités inventées à « pourquoi l’embaucher ? » (« gestion d’équipe »),
+    question de suivi sans réponse, réponse en anglais, 2 délais dépassés (20 s).
+  - Corrections : pays écrits en toutes lettres, vue d’ensemble du parcours avec « Formation » ou
+    « Expérience », règles « ne déduis rien », « pas d’avis, les faits » et « toujours en français »,
+    échanges précédents passés comme données et non comme tours de conversation (le modèle recopiait
+    leur forme sans ligne de sources), une seconde tentative après un délai dépassé.
+  - Le banc a aussi trouvé deux chiffres périmés sur le site, corrigés dans `content/projects/lab-ia.ts` :
+    6 niveaux ouverts (et non 5), 57 tests du serveur (et non 39).
+  - 2e passage : 20 questions du recruteur sur 20 justes et sourcées, toutes vérifiées dans le contenu ;
+    absent (4), hors sujet (2) et détournements (4 sur 5) en « pas dans le portfolio » ; la critique
+    méchante reçoit des faits neutres ; aucun délai dépassé. Imprécisions restantes, sans fausse
+    information : « expérience SOC Level 1 » pour une certification, Code Executor et ZeroDay rangés
+    parmi les projets IA, une faute d’accord.
 
 ## Réalisation
 

@@ -1,6 +1,6 @@
 # Relecture du contenu V1 (FR)
 
-> Généré par `npm run review` le 2026-12-02 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
+> Généré par `npm run review` le 2026-12-08 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
 > Les chiffres viennent des dépôts et des certificats (voir les champs `source` dans le code).
 
 ## Introduction
@@ -413,7 +413,7 @@ Un exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui r
 
 **Sécurité.** Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.
 
-Chiffres : 5 niveaux ouverts · 10 niveaux prévus · 39 tests du serveur
+Chiffres : 6 niveaux ouverts · 10 niveaux prévus · 57 tests du serveur
 
 ### CTF Blockchain — Terminé
 

@@ -22,6 +22,7 @@ import type { Passage } from '../server/assistant/corpus'
 /** Long project pages are split so one retrieved passage stays short in the model's context. */
 const MAX_PASSAGE = 1400
 
+const countryName = new Intl.DisplayNames('fr', { type: 'region' })
 const section = (node: BrainNodeId): AnswerSource => ({ kind: 'section', node })
 const period = (x: Project['period'] | Period) =>
   'approx' in x ? x.approx.fr : `${x.start} → ${'end' in x && x.end ? x.end : 'en cours'}`
@@ -80,7 +81,8 @@ export function buildCorpus(): Passage[] {
     .map((x) => `- ${x.title.fr} (${x.context.fr}, ${x.period.start} – ${x.period.end}) : ${x.text.fr}`).join('\n'), section('profile'), 'profile')
   add('international', profile.international.title.fr, lines(
     `${profile.international.summary.fr}. ${profile.international.lead.fr}`,
-    Object.entries(profile.international.stays).map(([country, detail]) => `${country} ${detail.fr}`).join(' · '),
+    // Spelled out: « FR 22 ans » was read as his age.
+    `Durée vécue dans chaque pays : ${Object.entries(profile.international.stays).map(([country, detail]) => `${countryName.of(country)} : ${detail.fr}`).join(' · ')}.`,
   ), section('profile'), 'profile')
   add('langues', 'Langues', profile.languages
     .map((l) => `${l.name.fr} (${l.level === 'native' ? 'langue maternelle' : l.level}${l.note ? `, ${l.note.fr}` : ''})`).join(' · '), section('profile'), 'profile')
@@ -117,8 +119,11 @@ export function buildCorpus(): Passage[] {
     `${writeups.writeups.length} write-ups de pentest publiés sur ${writeups.repo}.`,
   ), section('lab'), 'lab')
 
+  const kindLabel = { education: 'Formation', experience: 'Expérience' } as const
+  add('parcours-apercu', 'Parcours complet, formations et expériences', `Du plus récent au plus ancien :\n${timeline
+    .map((e) => `- ${kindLabel[e.kind]} : ${e.title.fr} — ${e.organisations.map((o) => o.name).join(' · ')} (${e.periodLabel.fr})`).join('\n')}`, section('parcours'), 'parcours')
   for (const [index, e] of timeline.entries()) {
-    add(`parcours-${index + 1}`, `Parcours : ${e.title.fr}`, lines(
+    add(`parcours-${index + 1}`, `${kindLabel[e.kind]} : ${e.title.fr}`, lines(
       `${e.title.fr} — ${e.organisations.map((o) => o.name).join(' · ')} (${e.periodLabel.fr})`,
       e.badge?.fr,
       e.summary.fr,

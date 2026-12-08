@@ -22,7 +22,7 @@
  {
   "id": "international",
   "title": "International",
-  "text": "5 langues · 6 pays où j’ai vécu. Un parcours immersif entre plusieurs pays m’a appris à m’adapter rapidement à de nouveaux environnements.\nFR 22 ans · LB 4 ans · SA 5 ans · QA 3 ans · CA 3 mois · PE 1 an et demi",
+  "text": "5 langues · 6 pays où j’ai vécu. Un parcours immersif entre plusieurs pays m’a appris à m’adapter rapidement à de nouveaux environnements.\nDurée vécue dans chaque pays : France : 22 ans · Liban : 4 ans · Arabie saoudite : 5 ans · Qatar : 3 ans · Canada : 3 mois · Pérou : 1 an et demi.",
   "source": {
    "kind": "section",
    "node": "profile"
@@ -412,7 +412,7 @@
  {
   "id": "projet-lab-ia",
   "title": "Projet CTF IA",
-  "text": "En développement · MVP · 2026-10 → en cours\nUn exercice de red teaming sur un vrai modèle, jouable sur ce site : 6 niveaux ouverts.\nUn exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser. Les niveaux 1 à 6 sont ouverts ; les 4 autres sont annoncés « À venir ».\nSécurité. Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.\nChiffres : 5 niveaux ouverts · 10 niveaux prévus · 39 tests du serveur\nTechnologies : React, TypeScript, Cloudflare Workers, Workers AI, D1",
+  "text": "En développement · MVP · 2026-10 → en cours\nUn exercice de red teaming sur un vrai modèle, jouable sur ce site : 6 niveaux ouverts.\nUn exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser. Les niveaux 1 à 6 sont ouverts ; les 4 autres sont annoncés « À venir ».\nSécurité. Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.\nChiffres : 6 niveaux ouverts · 10 niveaux prévus · 57 tests du serveur\nTechnologies : React, TypeScript, Cloudflare Workers, Workers AI, D1",
   "source": {
    "kind": "project",
    "slug": "lab-ia"
@@ -550,8 +550,18 @@
   "node": "lab"
  },
  {
+  "id": "parcours-apercu",
+  "title": "Parcours complet, formations et expériences",
+  "text": "Du plus récent au plus ancien :\n- Formation : Master of Science - Architecte des systèmes d’information — Epitech (2026 – 2028 · diplôme prévu en 2028)\n- Expérience : Développeur full-stack Salesforce — ULIT (01/2026 – 06/2026)\n- Formation : Pré-MSc — Epitech (09/2025 – 2026)\n- Expérience : Investissement et veille crypto — Personnel (Depuis 2022)\n- Expérience : Infrastructure de minage — Indépendant (2018 – 09/2022)\n- Expérience : Technicien mécanique - compétition et maintenance — G-Drive Racing · Wärtsilä · Renault (2017 – 07/2025)\n- Formation : Préparateur et développeur de véhicules de compétition (Bac+2) — École de la Performance (2017)\n- Expérience : Formation militaire — Armée de terre (2014 – 2016)",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
   "id": "parcours-1",
-  "title": "Parcours : Master of Science - Architecte des systèmes d’information",
+  "title": "Formation : Master of Science - Architecte des systèmes d’information",
   "text": "Master of Science - Architecte des systèmes d’information — Epitech (2026 – 2028 · diplôme prévu en 2028)\nEn cours · 1re année de master\nMaster informatique Bac+5 : une pédagogie par projets, au plus près des conditions de l’entreprise, pour devenir expert de sa spécialité.\n- En alternance : 4 jours en entreprise, 1 jour à l’école. Entreprise d’accueil recherchée.\n- Concevoir, déployer et piloter des projets techniques : gestion de projet, qualité, méthodes Agile.\n- Projet de fin d’études sur un an et demi : de l’analyse du besoin et du design thinking jusqu’à la production.\n- Anglais technique, pour travailler dans un environnement international.\n- Spécialisation à choisir en janvier 2027.",
   "source": {
    "kind": "section",
@@ -561,7 +571,7 @@
  },
  {
   "id": "parcours-2",
-  "title": "Parcours : Développeur full-stack Salesforce",
+  "title": "Expérience : Développeur full-stack Salesforce",
   "text": "Développeur full-stack Salesforce — ULIT (01/2026 – 06/2026)\nStage · 6 mois\nDéveloppement sur Salesforce : applications Apex, Lightning Web Components et JavaScript, et un éditeur de scripts interne utilisé en production.\n- Éditeur de scripts interne : exécution, historique, sauvegarde, versioning, planification et suivi des logs.\n- Résolution de tickets : corrections, évolutions fonctionnelles, traitement des données et des processus métier.\n- Mise en place de tests unitaires.",
   "source": {
    "kind": "section",
@@ -571,7 +581,7 @@
  },
  {
   "id": "parcours-3",
-  "title": "Parcours : Pré-MSc",
+  "title": "Formation : Pré-MSc",
   "text": "Pré-MSc — Epitech (09/2025 – 2026)\nAnnée préparatoire au Master of Science.\n- La « piscine » : quatre mois d’immersion intensive dans le code pour poser les bases de la programmation.\n- Développement en Python et en Java, développement web.\n- Initiation au DevOps, à l’IA, à la data et à la cybersécurité.",
   "source": {
    "kind": "section",
@@ -581,7 +591,7 @@
  },
  {
   "id": "parcours-4",
-  "title": "Parcours : Investissement et veille crypto",
+  "title": "Expérience : Investissement et veille crypto",
   "text": "Investissement et veille crypto — Personnel (Depuis 2022)\nActivité personnelle\nAprès le minage, je reste investi à titre personnel et je suis de près l’écosystème crypto : validation Ethereum, évolutions des protocoles, sécurité, régulation et trading.",
   "source": {
    "kind": "section",
@@ -591,7 +601,7 @@
  },
  {
   "id": "parcours-5",
-  "title": "Parcours : Infrastructure de minage",
+  "title": "Expérience : Infrastructure de minage",
   "text": "Infrastructure de minage — Indépendant (2018 – 09/2022)\nConception, assemblage et exploitation de fermes de minage (Ethereum avant le passage au Proof-of-Stake, Bitcoin, Monero, Raptoreum, Chia…).\n- Administration et supervision sous HiveOS, Braiins OS, Linux et Windows ; automatisation des redémarrages, mises à jour et gestion d’erreurs.\n- Optimisation des performances, de la consommation et du refroidissement (overclocking, undervolting).\n- Optimisation des stratégies de minage sur Ethereum : dual mining, Flashbots et Maximal Extractable Value (MEV).\n- Diagnostic des pannes et maintenance du matériel.",
   "source": {
    "kind": "section",
@@ -601,7 +611,7 @@
  },
  {
   "id": "parcours-6",
-  "title": "Parcours : Technicien mécanique - compétition et maintenance",
+  "title": "Expérience : Technicien mécanique - compétition et maintenance",
   "text": "Technicien mécanique - compétition et maintenance — G-Drive Racing · Wärtsilä · Renault (2017 – 07/2025)\nMécanique en compétition, puis en maintenance industrielle et en atelier automobile.\n- G-Drive Racing : championnat du monde d’endurance 2017, 1re place en LMP2 aux 6 Heures de Spa-Francorchamps (Belgique, 6 mai 2017) et participation aux 24 Heures du Mans. Responsable des pneumatiques sur prototype LMP2 (pressions, préchauffage, préparation des trains de pneus) et ravitaillement en carburant lors des arrêts aux stands.\n- Wärtsilä : contrôle et remise en service de pièces de moteurs marins et de groupes électrogènes.\n- Renault : diagnostic et réparation automobile.",
   "source": {
    "kind": "section",
@@ -611,7 +621,7 @@
  },
  {
   "id": "parcours-7",
-  "title": "Parcours : Préparateur et développeur de véhicules de compétition (Bac+2)",
+  "title": "Formation : Préparateur et développeur de véhicules de compétition (Bac+2)",
   "text": "Préparateur et développeur de véhicules de compétition (Bac+2) — École de la Performance (2017)\nAlternance\nFormation en alternance de technicien de compétition : préparer, optimiser et régler une voiture de course, de l’atelier jusqu’au circuit.\n- Moteur et boîte de vitesses : préparation et optimisation pour la performance.\n- Cartographie : temps d’injection, richesse, avance à l’allumage.\n- Châssis et suspensions : réglages pour adapter la voiture au circuit et au pilote.\n- Mise en pratique en entreprise et en conditions de course.",
   "source": {
    "kind": "section",
@@ -621,7 +631,7 @@
  },
  {
   "id": "parcours-8",
-  "title": "Parcours : Formation militaire",
+  "title": "Expérience : Formation militaire",
   "text": "Formation militaire — Armée de terre (2014 – 2016)\nDe la préparation commando à l’engagement comme militaire du rang : rigueur, endurance et esprit d’équipe en conditions exigeantes.\n- Préparation militaire commando, puis stage au Centre national d’entraînement commando (CNEC) de Mont-Louis : franchissement, rusticité, autonomie.\n- Engagement et formation initiale de militaire du rang au 2e Régiment d’infanterie de marine (2e RIMa).",
   "source": {
    "kind": "section",
