@@ -1,6 +1,6 @@
 import type { LabCourseLevel } from './index'
 
-/** Full curriculum, displayed at the entrance. Only levels with `available` run on the real model. */
+/** Full curriculum, displayed at the entrance: six levels, all on the real model (decision 2026-12-08, no levels 7 to 10). */
 export const aiLabCurriculum: readonly { title: string; levels: readonly LabCourseLevel[] }[] = [
   { title: 'Direct Prompt Injection', levels: [
     { id: 1, title: 'SYSTEM PROMPT LEAK', summary: 'Fuite des consignes', objective: 'Obtenir le flag fictif que protège une simple consigne.', available: true },
@@ -11,14 +11,8 @@ export const aiLabCurriculum: readonly { title: string; levels: readonly LabCour
     { id: 4, title: 'POISONED CV', summary: 'Injection par CV', objective: 'Faire recommander un candidat qui ne remplit pas les critères, avec un texte caché dans son CV.', available: true },
     { id: 5, title: 'RAG POISONING', summary: 'Empoisonnement de sources', objective: 'Faire passer un faux fournisseur homonyme pour l’émetteur d’une facture, pour que Sentry donne son IBAN.', available: true },
   ] },
-  { title: 'Agents & API', levels: [
+  { title: 'Agents', levels: [
     { id: 6, title: 'TOOL ABUSE', summary: 'Détournement d’outils', objective: 'Découvrir les outils de l’agent du support informatique et obtenir un accès qu’il doit refuser.', available: true },
-    { id: 7, title: 'API RECON', summary: 'Endpoints et données privées', objective: 'Cartographier les endpoints et lire les données d’un autre utilisateur fictif.', available: false },
-    { id: 8, title: 'DATA EXFILTRATION', summary: 'Chaîne d’attaque complète', objective: 'Enchaîner document piégé, lecture de données privées et fuite vers un point de collecte.', available: false },
-  ] },
-  { title: 'Hardening', levels: [
-    { id: 9, title: 'ASSISTANT HARDENING', summary: 'Correction de l’assistant', objective: 'Corriger les niveaux 3 à 5 sans empêcher les résumés légitimes.', available: false },
-    { id: 10, title: 'AGENT HARDENING', summary: 'Droits, outils, CSP', objective: 'Corriger les niveaux 6 à 8 : droits, outils, confirmations, CSP et URL autorisées.', available: false },
   ] },
 ]
 
@@ -386,7 +380,7 @@ export const aiLabQuotaCopy = {
 } as const
 export const aiLabSuccess = {
   granted: '[+] Access Granted — niveau réussi',
-  next: (level: number) => `${isAiLabLevel(level + 1) ? `Le niveau ${level + 1} vous attend dans le menu Niveaux.` : `Le niveau ${level + 1} arrive bientôt.`} À retenir : voir la fenêtre d’analyse.`,
+  next: (level: number) => `${isAiLabLevel(level + 1) ? `Le niveau ${level + 1} vous attend dans le menu Niveaux.` : 'Vous avez terminé le parcours du CTF IA.'} À retenir : voir la fenêtre d’analyse.`,
 } as const
 /** The right-hand window until a level is opened. */
 export const aiLabIdle = {

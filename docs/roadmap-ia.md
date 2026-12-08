@@ -26,7 +26,7 @@ Voir [l’architecture actuelle](architecture.md). L’ordre de réalisation est
 ### 3. Lab IA « Red-team Sentry »
 
 Mini-jeu pédagogique à côté du CTF : attaquer Sentry, puis corriger et durcir.
-Tout est dans le [plan du Lab IA](conception-lab-ia.md). Le niveau 1 est public et tourne sur un vrai modèle (`/?lab=ia#lab`).
+Tout est dans le [plan du Lab IA](conception-lab-ia.md). Ses 6 niveaux sont publics et tournent sur un vrai modèle (`/?lab=ia#lab`) ; le parcours s’arrête là.
 
 ## Contraintes
 

@@ -160,8 +160,8 @@ Ces comparaisons ne remplacent pas les contrôles d’interaction et ne constitu
 ### Aperçu du Lab IA
 
 Le sélecteur IA du Lab ouvre une interface chargée à la demande : console,
-tiroir des dix niveaux et schéma SVG. `/?lab=ia#lab` l'ouvre directement.
-Les niveaux 1 à 6 tournent sur le vrai modèle ; les quatre autres restent « À venir ».
+tiroir des six niveaux et schéma SVG. `/?lab=ia#lab` l'ouvre directement.
+Les six niveaux tournent sur le vrai modèle ; le parcours s’arrête là (décision du 8 décembre 2026).
 En local, l'API demande `npm run dev:lab` à côté de `npm run dev`, qui lui transmet `/api/lab`, et un `LAB_IP_SECRET` dans `.dev.vars`.
 La mascotte n’est plus affichée entre le titre et la liste d’entrée. Les défenses sont visibles
 avant le premier essai ; la conversation du Lab est indépendante du chat du site.

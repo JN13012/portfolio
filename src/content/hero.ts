@@ -70,7 +70,7 @@ export const hero = {
   labs: [
     // Each CTF's total number of levels (Jérémie, 2026-11-05); its panel says which ones are playable today.
     { id: 'cyber', label: { fr: 'Cyber', en: 'Cyber' }, detail: { fr: '9 niveaux', en: '9 levels' } },
-    { id: 'ia', label: { fr: 'IA', en: 'AI' }, detail: { fr: '10 niveaux', en: '10 levels' } },
+    { id: 'ia', label: { fr: 'IA', en: 'AI' }, detail: { fr: '6 niveaux', en: '6 levels' } },
     { id: 'blockchain', label: { fr: 'Blockchain' }, detail: { fr: '3 niveaux' } },
   ],
   /** The cyber lab's panel (CTF levels as in CtfIntro, write-ups counted from writeups.json). */

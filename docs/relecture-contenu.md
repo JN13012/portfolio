@@ -23,7 +23,7 @@ Certificats : IBM AI Developer (Professional Certificate) · Jr Penetration Test
 
 Projets : argos (Agents IA cyber · en développement) · blocktrader (Bot de trading · paper trading) · salesforce-executor (En production chez ULIT) · zeroday (Jeu mobile · en conception)
 
-CTF : Cyber (9 niveaux) · IA (10 niveaux) · Blockchain (3 niveaux)
+CTF : Cyber (9 niveaux) · IA (6 niveaux) · Blockchain (3 niveaux)
 
 **CTF Cyber** : Un CTF jouable dans le navigateur, en 9 niveaux, et mes write-ups de pentest. Reconnaissance : Linux, réseau, scan et énumération · Exploitation : Web et injection SQL, hashs et SSH, élévation de privilèges · Défense : SIEM, forensique, durcissement WAF, firewall et IDS
 
@@ -407,13 +407,13 @@ Chiffres : 729 notes
 
 ### CTF IA — En développement · MVP
 
-*Carte* : Un exercice de red teaming sur un vrai modèle, jouable sur ce site : 6 niveaux ouverts.
+*Carte* : Un exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.
 
-Un exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser. Les niveaux 1 à 6 sont ouverts ; les 4 autres sont annoncés « À venir ».
+Un exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser.
 
 **Sécurité.** Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.
 
-Chiffres : 6 niveaux ouverts · 10 niveaux prévus · 57 tests du serveur
+Chiffres : 6 niveaux · 57 tests du serveur
 
 ### CTF Blockchain — Terminé
 

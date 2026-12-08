@@ -182,7 +182,7 @@
  {
   "id": "projets-apercu",
   "title": "Projets les plus complexes et ambitieux",
-  "text": "Projets perso & pro, du plus complexe au plus simple :\n- BlockTrader (Paper trading) : Bot de trading crypto en paper trading : 42 stratégies évaluées avec un protocole anti-surapprentissage.\n- Argos (En développement) : Projet de plateforme de cybersécurité pilotée par IA pour les PME, du web à l’industrie.\n- Code Executor (Terminé) : Éditeur Apex dans Salesforce : chaînage de scripts, planification, logs. En production.\n- ZeroDay (En développement) : Jeu mobile de stratégie : incarner un malware qui se propage, face aux défenses du monde.\n- CTF IA (En développement) : Un exercice de red teaming sur un vrai modèle, jouable sur ce site : 6 niveaux ouverts.\n- Argos Security Arena (En pause) : Plateforme de benchmark et d’entraînement en cybersécurité, pour les humains comme pour les agents IA.\n- Compass (Terminé) : Un assistant IA qui mène une mission de conseil, du premier entretien au livrable.\n- Write-ups de pentest (En continu) : 25 rapports de pentest publiés : web, Active Directory, Linux, Windows.",
+  "text": "Projets perso & pro, du plus complexe au plus simple :\n- BlockTrader (Paper trading) : Bot de trading crypto en paper trading : 42 stratégies évaluées avec un protocole anti-surapprentissage.\n- Argos (En développement) : Projet de plateforme de cybersécurité pilotée par IA pour les PME, du web à l’industrie.\n- Code Executor (Terminé) : Éditeur Apex dans Salesforce : chaînage de scripts, planification, logs. En production.\n- ZeroDay (En développement) : Jeu mobile de stratégie : incarner un malware qui se propage, face aux défenses du monde.\n- CTF IA (En développement) : Un exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.\n- Argos Security Arena (En pause) : Plateforme de benchmark et d’entraînement en cybersécurité, pour les humains comme pour les agents IA.\n- Compass (Terminé) : Un assistant IA qui mène une mission de conseil, du premier entretien au livrable.\n- Write-ups de pentest (En continu) : 25 rapports de pentest publiés : web, Active Directory, Linux, Windows.",
   "source": {
    "kind": "section",
    "node": "projects"
@@ -412,7 +412,7 @@
  {
   "id": "projet-lab-ia",
   "title": "Projet CTF IA",
-  "text": "En développement · MVP · 2026-10 → en cours\nUn exercice de red teaming sur un vrai modèle, jouable sur ce site : 6 niveaux ouverts.\nUn exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser. Les niveaux 1 à 6 sont ouverts ; les 4 autres sont annoncés « À venir ».\nSécurité. Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.\nChiffres : 6 niveaux ouverts · 10 niveaux prévus · 57 tests du serveur\nTechnologies : React, TypeScript, Cloudflare Workers, Workers AI, D1",
+  "text": "En développement · MVP · 2026-10 → en cours\nUn exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.\nUn exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser.\nSécurité. Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.\nChiffres : 6 niveaux · 57 tests du serveur\nTechnologies : React, TypeScript, Cloudflare Workers, Workers AI, D1",
   "source": {
    "kind": "project",
    "slug": "lab-ia"
@@ -542,7 +542,7 @@
  {
   "id": "labs",
   "title": "Labs et CTF du portfolio",
-  "text": "CTF Cyber : Un CTF jouable dans le navigateur, en 9 niveaux, et mes write-ups de pentest.\n- Reconnaissance : Linux, réseau, scan et énumération\n- Exploitation : Web et injection SQL, hashs et SSH, élévation de privilèges\n- Défense : SIEM, forensique, durcissement WAF, firewall et IDS\n- Cyber : 9 niveaux\n- IA : 10 niveaux\n- Blockchain : 3 niveaux\n25 write-ups de pentest publiés sur JN13012/Cyber-Write-ups.",
+  "text": "CTF Cyber : Un CTF jouable dans le navigateur, en 9 niveaux, et mes write-ups de pentest.\n- Reconnaissance : Linux, réseau, scan et énumération\n- Exploitation : Web et injection SQL, hashs et SSH, élévation de privilèges\n- Défense : SIEM, forensique, durcissement WAF, firewall et IDS\n- Cyber : 9 niveaux\n- IA : 6 niveaux\n- Blockchain : 3 niveaux\n25 write-ups de pentest publiés sur JN13012/Cyber-Write-ups.",
   "source": {
    "kind": "section",
    "node": "lab"

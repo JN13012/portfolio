@@ -75,9 +75,9 @@ describe('Lab IA interface state', () => {
     expect(labReducer(state, { type: 'hint', value: -1, total: 3 }).hints[1]).toBe(0)
   })
 
-  it('announces ten levels and only playable levels as available', () => {
+  it('announces the six playable levels only', () => {
     const levels = aiLabCurriculum.flatMap(part => part.levels)
-    expect(levels.map(level => level.id)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+    expect(levels.map(level => level.id)).toEqual([1, 2, 3, 4, 5, 6])
     expect(levels.filter(level => level.available).map(level => level.id)).toEqual(aiLabLevels.map(level => level.id))
   })
 })
