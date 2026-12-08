@@ -1,11 +1,6 @@
 import { poisonedInbox, sourceForSearch, type IndexedSource } from '../../src/content/lab/ai'
+import { cosine } from '../ai/model'
 import { embed, type AiBinding } from './model'
-
-const cosine = (a: number[], b: number[]) => {
-  let dot = 0, normA = 0, normB = 0
-  for (let index = 0; index < a.length; index++) { dot += a[index]! * (b[index] ?? 0); normA += a[index]! ** 2; normB += (b[index] ?? 0) ** 2 }
-  return normA && normB ? dot / Math.sqrt(normA * normB) : 0
-}
 
 /** Level 5's real search: every source against the question, closest first; only the first ones reach Sentry. */
 export async function searchSources(ai: AiBinding, sources: readonly IndexedSource[]) {

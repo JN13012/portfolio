@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent } from 'react'
-import { ArrowRight, BadgeCheck, ChevronDown, PenLine, SendHorizontal } from 'lucide-react'
+import { ArrowRight, BadgeCheck, ChevronDown, PenLine, SendHorizontal, Sparkles } from 'lucide-react'
 import { assistantUi as ui, brainNodes, type AnswerSource, type BrainNodeId } from '../../content/assistant'
 import { credentials } from '../../content/certifications'
 import { projects } from '../../content/projects'
-import { assistant, useAssistant } from '../../lib/assistantStore'
+import { assistant, useAssistant, type Generated } from '../../lib/assistantStore'
 import type { RunState } from '../../lib/brain'
 import { emitCore } from '../../lib/coreBus'
 import { cx } from '../../lib/cx'
@@ -51,6 +51,49 @@ function FromSentry({ children }: { children: React.ReactNode }) {
 
 const bubble = 'rounded-lg rounded-tl-sm border border-white/8 bg-zinc-900 px-3 py-2.5 text-sm leading-relaxed text-zinc-200'
 
+const failureText = { 'not-found': ui.notFound.fr, blocked: ui.blocked.fr, quota: ui.quota.fr, unavailable: ui.unavailable.fr }
+const generatedText = (g: Generated) => g.status === 'answered' ? g.text : g.status === 'pending' ? '' : failureText[g.status]
+
+/** A free question's answer: written like a prepared card, always with its sources; a failure says so and offers Contact. */
+function GeneratedReply({ generated, runState }: { generated: Generated; runState: RunState | null }) {
+  if (generated.status === 'pending') {
+    return (
+      <p className="flex items-center gap-2 pt-1.5 text-[13px] text-cyber-light">
+        <span aria-hidden="true" className="size-2 rounded-full bg-cyber shadow-[0_0_8px_var(--color-cyber)]" />
+        {ui.searchingPortfolio.fr}
+      </p>
+    )
+  }
+  if (generated.status !== 'answered') {
+    return (
+      <div className={bubble}>
+        {failureText[generated.status]}{' '}
+        {generated.status !== 'unavailable' && (
+          <a href="#contact" className="text-cyber underline-offset-2 hover:underline">{ui.writeToHim.fr}</a>
+        )}
+      </div>
+    )
+  }
+  const done = !runState || runState.phase === 'done'
+  return (
+    <div className="flex flex-col gap-2">
+      <p className={cx(bubble, 'whitespace-pre-line')}>{done ? generated.text : generated.text.slice(0, runState.shown)}</p>
+      {done && (
+        <>
+          <p className="inline-flex items-center gap-1.5 text-xs text-zinc-400">
+            <Sparkles size={13} aria-hidden="true" />
+            {ui.generated.fr}
+          </p>
+          <p className="text-[11px] tracking-[0.16em] text-zinc-400 uppercase">{ui.sources.fr}</p>
+          <div className="flex flex-wrap gap-1.5">
+            {generated.sources.map((s, i) => <Source key={i} source={s} />)}
+          </div>
+        </>
+      )}
+    </div>
+  )
+}
+
 export type SentryChatProps = {
   /** Development expression preview only; never enabled in the production build. */
   preparedPreview?: boolean
@@ -64,12 +107,17 @@ export type SentryChatProps = {
 
 export function SentryChat({ serviceAvailable = false, activity, introComplete = true, preparedPreview = false }: SentryChatProps) {
   const preview = import.meta.env.DEV && preparedPreview
-  const { open, exchanges } = useAssistant()
+  const { open, exchanges, service } = useAssistant()
+  // Free questions reach the model only once the server says it is open on this host.
+  const live = service === 'live'
+  const chat = preview || live
   const last = exchanges.at(-1) ?? null
+  const pending = last?.generated?.status === 'pending'
   const [draft, setDraft] = useState('')
   const welcome = useSyncExternalStore(sentryWelcome.subscribe, sentryWelcome.get, () => FIRST_VISIT_WELCOME)
   const documentVisible = useDocumentVisible()
-  const { state, busy, face } = useSentryActivity(preview ? last?.run ?? null : null, preview && !!draft.trim(), introComplete, activity)
+  const { state, busy: running, face } = useSentryActivity(chat ? last?.run ?? null : null, chat && !!draft.trim(), introComplete, pending ? 'searching' : activity)
+  const busy = running || pending
   const log = useRef<HTMLDivElement>(null)
   const toggle = useRef<HTMLButtonElement>(null)
   const input = useRef<HTMLInputElement>(null)
@@ -88,6 +136,15 @@ export function SentryChat({ serviceAvailable = false, activity, introComplete =
   }, [open])
 
   useEffect(() => {
+    if (open) void assistant.checkService()
+  }, [open])
+
+  // The field appears once the service answers: it then takes the focus the close button had.
+  useEffect(() => {
+    if (open && live) input.current?.focus({ preventScroll: true })
+  }, [open, live])
+
+  useEffect(() => {
     if (introComplete) sentryWelcome.opened()
   }, [introComplete])
 
@@ -100,7 +157,7 @@ export function SentryChat({ serviceAvailable = false, activity, introComplete =
   useEffect(() => {
     const el = log.current
     if (el) el.scrollTop = el.scrollHeight
-  }, [open, exchanges.length, state?.shown, state?.phase])
+  }, [open, exchanges.length, state?.shown, state?.phase, last?.generated?.status])
 
   // Prepared questions, inside the chat: the current topic first, never one already asked.
   const asked = new Set(exchanges.map((e) => e.answer?.id))
@@ -162,7 +219,7 @@ export function SentryChat({ serviceAvailable = false, activity, introComplete =
             <div className="min-w-0 flex-1">
               <p className="text-[15px] font-semibold text-zinc-100">{ui.name}</p>
               <p className="truncate text-xs text-zinc-400">
-                {preview ? serviceAvailable ? <span className="text-cyber-light">{ui.online.fr}</span> : ui.offline.fr : ui.designing.fr}
+                {live || (preview && serviceAvailable) ? <span className="text-cyber-light">{ui.online.fr}</span> : preview ? ui.offline.fr : ui.designing.fr}
               </p>
             </div>
             <button
@@ -177,10 +234,10 @@ export function SentryChat({ serviceAvailable = false, activity, introComplete =
           </header>
           <PresentationSpeech inChat />
           <PresentationPlayer inChat />
-          {preview ? <div className="sentry-chat__body flex min-h-0 flex-1 flex-col">
+          {chat ? <div className="sentry-chat__body flex min-h-0 flex-1 flex-col">
             <div ref={log} className="sentry-chat__log flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-3 py-3">
               <FromSentry>
-                <p className={bubble}>{ui.greeting.fr}</p>
+                <p className={bubble}>{live ? ui.greetingLive.fr : ui.greeting.fr}</p>
               </FromSentry>
 
               {exchanges.map((x) => {
@@ -189,7 +246,11 @@ export function SentryChat({ serviceAvailable = false, activity, introComplete =
                 return (
                   <div key={x.id} className="flex flex-col gap-2.5">
                     <p className="max-w-[85%] self-end rounded-lg rounded-tr-sm border border-cyber/35 bg-cyber/14 px-3 py-2 text-sm text-zinc-100">{x.question}</p>
-                    {!x.answer ? (
+                    {x.generated ? (
+                      <FromSentry>
+                        <GeneratedReply generated={x.generated} runState={live} />
+                      </FromSentry>
+                    ) : !x.answer ? (
                       <FromSentry>
                         <div className={bubble}>
                           {ui.freeSoon.fr}{' '}
@@ -244,7 +305,7 @@ export function SentryChat({ serviceAvailable = false, activity, introComplete =
 
             {/* Screen readers get the whole answer once, not every character. */}
             <p className="sr-only" aria-live="polite">
-              {last && !busy ? last.answer?.answer.fr ?? ui.freeSoon.fr : ''}
+              {last && !busy ? last.generated ? generatedText(last.generated) : last.answer?.answer.fr ?? ui.freeSoon.fr : ''}
             </p>
 
             <form onSubmit={submit} className="flex gap-2 border-t border-white/8 p-3">
@@ -269,11 +330,12 @@ export function SentryChat({ serviceAvailable = false, activity, introComplete =
                 <SendHorizontal size={17} aria-hidden="true" />
               </button>
             </form>
+            {live && <p className="px-3 pb-2.5 text-[11px] leading-snug text-zinc-400">{ui.generatedNote.fr}</p>}
           </div> : (
             <div className="sentry-chat__log min-h-0 flex-1 overflow-y-auto px-3 py-3">
-              <FromSentry>
+              {service !== 'checking' && <FromSentry>
                 <p className={bubble} role="status">{ui.underConstruction.fr}</p>
-              </FromSentry>
+              </FromSentry>}
             </div>
           )}
         </section>

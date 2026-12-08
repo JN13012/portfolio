@@ -1,0 +1,842 @@
+[
+ {
+  "id": "profil",
+  "title": "Qui est Jérémie Nagi",
+  "text": "Jérémie Nagi : Développeur IA et Pentester junior.\nJe développe des solutions IA et identifie les vulnérabilités des systèmes pour mieux les sécuriser.\nDans la blockchain depuis 2018, du minage aux smart contracts.\nJe suis arrivé à l’IA et à la cybersécurité par un chemin peu commun. Chaque étape m’a laissé quelque chose que j’utilise aujourd’hui.\nFormation en cours : Master of Science · Architecte des SI, Epitech Marseille · 1re année.\nEn bref : 5 langues · 6 pays · Master of Science · Epitech · Jr Penetration Tester · IBM AI Developer · Ex-militaire · Disponible immédiatement",
+  "source": {
+   "kind": "section",
+   "node": "profile"
+  },
+  "node": "profile"
+ },
+ {
+  "id": "points-forts",
+  "title": "Points forts et expériences marquantes",
+  "text": "- Décider sous pression, agir ensemble (Armée, 2014 – 2016) : L’exigence du terrain m’a appris la discipline, la cohésion et l’importance de pouvoir compter les uns sur les autres.\n- Diagnostiquer vite, sans droit à l’erreur (Mécanique, 2017 – 2025) : Responsable des pneumatiques d’un prototype LMP2 lors du FIA World Endurance Championship, WEC 2017. Un arrêt au stand ne se rejoue pas.\n- Monter et superviser une infrastructure de minage (Blockchain, 2018 – aujourd’hui) : Ma première expérience entrepreneuriale dans l’exploitation de systèmes informatiques, avec la responsabilité du bon fonctionnement et de la rentabilité. Elle m’a amené à me reconvertir dans l’informatique. Aujourd’hui, le minage a laissé place à des validateurs Ethereum.",
+  "source": {
+   "kind": "section",
+   "node": "profile"
+  },
+  "node": "profile"
+ },
+ {
+  "id": "international",
+  "title": "International",
+  "text": "5 langues · 6 pays où j’ai vécu. Un parcours immersif entre plusieurs pays m’a appris à m’adapter rapidement à de nouveaux environnements.\nFR 22 ans · LB 4 ans · SA 5 ans · QA 3 ans · CA 3 mois · PE 1 an et demi",
+  "source": {
+   "kind": "section",
+   "node": "profile"
+  },
+  "node": "profile"
+ },
+ {
+  "id": "langues",
+  "title": "Langues",
+  "text": "Français (langue maternelle) · Anglais (C1) · Espagnol (C1) · Arabe (C1, libanais et littéraire) · Allemand (A1)",
+  "source": {
+   "kind": "section",
+   "node": "profile"
+  },
+  "node": "profile"
+ },
+ {
+  "id": "interets",
+  "title": "Centres d’intérêt",
+  "text": "Finance (Les marchés crypto, à l’origine de BlockTrader.) · Géopolitique (Suivre la géopolitique, c’est aussi suivre les avancées de l’IA, les menaces cyber et les régulations.) · Voyages (Six pays où j’ai vécu et 18 visités.) · Sport (Course à pied, natation, renforcement musculaire, randonnées…)",
+  "source": {
+   "kind": "section",
+   "node": "profile"
+  },
+  "node": "profile"
+ },
+ {
+  "id": "disponibilite",
+  "title": "Disponibilité et recherche",
+  "text": "Disponible immédiatement\nRecherche : Alternance · Stage possible\nLocalisation : Marseille · mobile dans toute la France\nContact : formulaire de la section Contact ou email jeremie.nagi@epitech.eu.",
+  "source": {
+   "kind": "section",
+   "node": "contact"
+  },
+  "node": "contact"
+ },
+ {
+  "id": "metier-ia",
+  "title": "Métier : IA",
+  "text": "Des applications LLM de bout en bout (RAG, voix, orchestration), avec des garde-fous pensés dès la conception.\nPreuves : IBM AI Developer Professional · 4 applications LLM publiées · Atelier « Supercharging Your Pentesting With AI »",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "metier-data",
+  "title": "Métier : Data",
+  "text": "Des données publiques à la décision : nettoyage, géotraitement, cartes et indicateurs sourcés.\nPreuves : 2e place au hackathon Microsoft × Citiz · Réseau piéton de 16,6 M de nœuds",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "metier-cyber",
+  "title": "Métier : Cyber",
+  "text": "Pentest web et Active Directory avec une méthode documentée de bout en bout, et une montée en compétence côté SOC.\nPreuves : Jr Penetration Tester (96 h) · 25 write-ups publiés · Un audit web autorisé · SOC Level 1 (66 h)",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "metier-dev",
+  "title": "Métier : Dev",
+  "text": "Du code testé et automatisé, du prototype à la production.\nPreuves : Stage full-stack Salesforce (ULIT) · Un outil interne en production · 56 tests et CI durcie sur BlockTrader",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "metier-devops",
+  "title": "Métier : DevOps",
+  "text": "Conteneurs, orchestration et intégration continue, avec un pipeline durci sur BlockTrader.\nPreuves : Déploiement Kubernetes multi-nœuds (Bernstein) · Jenkins configuré par le code (My_Marvin) · 56 tests et CI durcie sur BlockTrader",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "metier-blockchain",
+  "title": "Métier : Blockchain",
+  "text": "Des smart contracts attaqués, corrigés et testés, après des années d’infrastructure de minage.\nPreuves : Minage et infrastructure blockchain depuis 2018 · Un CTF de smart contracts Solidity, 35 tests Foundry",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "competences-ia",
+  "title": "Compétences ia",
+  "text": "- Applications LLM : LangChain, RAG, FAISS, Gemini, Vertex AI, IBM watsonx, Llama 3, Groq, Hugging Face Transformers, Gradio\n- Voix et langage : Whisper, IBM Watson STT / TTS, spaCy, NLP\n- Python et données : Python, Flask, PyTorch, Pandas, NumPy",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "competences-data",
+  "title": "Compétences data",
+  "text": "- Traitement de données : Python, Pandas, NumPy, SciPy, Parquet\n- Géodonnées : GeoPandas, Shapely, OSMnx, NetworkX",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "competences-cyber",
+  "title": "Compétences cyber",
+  "text": "- Pentest web et réseau : Nmap, Gobuster, Burp Suite, SQLMap, Metasploit, OWASP Top 10\n- Active Directory et Windows : NetExec, Impacket, Responder, ldapsearch, rpcclient, smbclient\n- Mots de passe et élévation de privilèges : Hashcat, John the Ripper, Hydra, SUID / sudo / cron, Linux, Windows\n- Défense et analyse : Splunk, Wireshark, Snort, Fail2ban, FlareVM, REMnux, CyberChef\n- Conformité : ISO 27001, RGPD",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "competences-dev",
+  "title": "Compétences dev",
+  "text": "- Langages : TypeScript, JavaScript, Python, Java, C#, C++, Rust, Apex, SQL\n- Web et back-end : React, Next.js, NestJS, FastAPI, Express, Prisma, Drizzle, Socket.IO, Electron, Lightning Web Components\n- Données : PostgreSQL, MySQL, MongoDB, Redis\n- Tests : Vitest, Jest, pytest",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "competences-devops",
+  "title": "Compétences devops",
+  "text": "- Conteneurs et orchestration : Docker, Docker Compose, Kubernetes, k3d, Traefik\n- Intégration continue : GitHub Actions, Jenkins, Groovy",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "competences-blockchain",
+  "title": "Compétences blockchain",
+  "text": "- Smart contracts : Solidity, Foundry, OpenZeppelin, Slither, web3.py\n- Infrastructure de minage : HiveOS, Braiins OS, Flashbots",
+  "source": {
+   "kind": "section",
+   "node": "expertise"
+  },
+  "node": "expertise"
+ },
+ {
+  "id": "projets-apercu",
+  "title": "Projets les plus complexes et ambitieux",
+  "text": "Projets perso & pro, du plus complexe au plus simple :\n- BlockTrader (Paper trading) : Bot de trading crypto en paper trading : 42 stratégies évaluées avec un protocole anti-surapprentissage.\n- Argos (En développement) : Projet de plateforme de cybersécurité pilotée par IA pour les PME, du web à l’industrie.\n- Code Executor (Terminé) : Éditeur Apex dans Salesforce : chaînage de scripts, planification, logs. En production.\n- ZeroDay (En développement) : Jeu mobile de stratégie : incarner un malware qui se propage, face aux défenses du monde.\n- CTF IA (En développement) : Un exercice de red teaming sur un vrai modèle, jouable sur ce site : 6 niveaux ouverts.\n- Argos Security Arena (En pause) : Plateforme de benchmark et d’entraînement en cybersécurité, pour les humains comme pour les agents IA.\n- Compass (Terminé) : Un assistant IA qui mène une mission de conseil, du premier entretien au livrable.\n- Write-ups de pentest (En continu) : 25 rapports de pentest publiés : web, Active Directory, Linux, Windows.",
+  "source": {
+   "kind": "section",
+   "node": "projects"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projets-epitech",
+  "title": "Projets Epitech les plus complexes",
+  "text": "Projets Epitech, du plus complexe au plus simple :\n- Time Manager (En développement) : App de pointage : employés, équipes et indicateurs, connexion Microsoft.\n- Hackathon Microsoft × Citiz (Terminé) : Où ouvrir une station d’autopartage : réseau piéton de 16,6 M de nœuds.\n- Générateur OTP RCS (Terminé) : Backend 2FA : codes à 6 chiffres envoyés par RCS, hachés et à essais limités.\n- ChatFlow (Terminé) : Messagerie temps réel : serveurs, salons, rôles, sur le web et en desktop.\n- Bernstein - Kubernetes (Terminé) : Une app de vote en microservices déployée sur un cluster Kubernetes multi-nœuds.\n- Bookworm (Terminé) : Analyse de livres Gutenberg en NLP : thèmes, personnages, résumé et fiche.\n- Vaultborn (Terminé) : Action-RPG 2D en Java : 7 classes jouables, mondes connectés, sauvegarde.\n- POPEYE (Terminé) : Une app de vote en microservices, orchestrée avec Docker Compose.",
+  "source": {
+   "kind": "section",
+   "node": "projects"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-blocktrader",
+  "title": "Projet BlockTrader",
+  "text": "Paper trading · 2026-07 → en cours\nBot de trading crypto en paper trading : 42 stratégies évaluées avec un protocole anti-surapprentissage.\nBot de trading crypto en paper trading, en conditions réelles. Il a testé des milliers de stratégies sur huit ans d’historique BTC et ETH pour ne garder que les plus prometteuses. Relié à de nombreuses sources de données publiques, il suit déjà 11 indicateurs du marché ; demain, une IA les analysera pour lire la situation, réduire l’exposition et favoriser les stratégies adaptées au marché du moment.\nPensé pour être piloté par une IA : stratégies évaluées et lecture du marché lui fourniront des conclusions vérifiables, et une règle de sûreté borne déjà ce qu’elle pourra faire.\nUn observatoire du marché qui historise 11 indicateurs publics, et une méthodologie statistique contre le surapprentissage (Sharpe dégonflé, holdout scellé).\nDes stratégies sur BTC et ETH, et une lecture du marché crypto nourrie par des données publiques, dont celles de la chaîne via web3.py.\nMoteur Python compilé (numba), vérifié contre VectorBT et une boucle de référence, 56 tests, CI durcie, exécution serverless.\nChiffres : ≈ 4 000 stratégies testées · 42 stratégies sélectionnées · 7 familles de stratégies · 11 indicateurs de marché suivis\nTechnologies : Python, NumPy, Numba, Pandas, VectorBT, web3.py, GitHub Actions, Google Cloud Scheduler, React, TypeScript",
+  "source": {
+   "kind": "project",
+   "slug": "blocktrader"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-argos",
+  "title": "Projet Argos",
+  "text": "En développement · POC · 2026-07 → en cours\nProjet de plateforme de cybersécurité pilotée par IA pour les PME, du web à l’industrie.\nUn projet de plateforme de cybersécurité pilotée par IA pour les PME sans équipe cyber : auditer, surveiller et faire corriger leur sécurité, avec une validation humaine à chaque étape.\nSix domaines d’audit prévus, du web à l’industrie, et un cadre écrit avant le code : mandat et périmètre non contournables, sources publiques, respect du RGPD.\nDes agents IA prévus pour planifier, analyser et rapprocher les données, avec une règle : l’IA assiste, les capacités essentielles fonctionnent sans elle. Encore à développer.\nCe qu’Argos couvrira. Six domaines prévus :\n- Applications web\n- IA et agents\n- Réseau\n- Identités et cloud\n- Détection et réponse aux incidents\n- Environnements spécialisés\nOù en est le projet. Le début du moteur OSINT est en place et la structure de la brique pentest est posée. Les agents IA et les six domaines restent à développer.\nChiffres : 6 domaines de sécurité prévus\nTechnologies : Python, FastAPI, Pydantic, React, SQLite, pytest",
+  "source": {
+   "kind": "project",
+   "slug": "argos"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-pentest",
+  "title": "Projet Write-ups de pentest",
+  "text": "En continu · 2026-04 → 2026-10\n25 rapports de pentest publiés : web, Active Directory, Linux, Windows.\n25 rapports de tests d’intrusion publiés sur des machines d’entraînement, de la reconnaissance à l’élévation de privilèges.\nCe qu’ils couvrent. Sur 10 machines Exegol et 15 salles TryHackMe : web, Active Directory et Kerberos, élévation de privilèges Linux et Windows, mots de passe, rétro-ingénierie.\nChiffres : 25 write-ups publiés\nTechnologies : Nmap, Gobuster, Burp Suite, Hydra, Netcat, NetExec, Impacket, Hashcat, John the Ripper",
+  "source": {
+   "kind": "project",
+   "slug": "pentest"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-zeroday",
+  "title": "Projet ZeroDay",
+  "text": "En développement · 2026-08 → en cours\nJeu mobile de stratégie : incarner un malware qui se propage, face aux défenses du monde.\nJeu mobile de stratégie où le joueur incarne un malware évolutif qui se propage à travers les infrastructures mondiales, jusqu’à corrompre une IA et menacer l’existence de l’humanité. Les nations réagissent, renforcent leur cybersécurité et développent un neutralisateur pour l’éradiquer.\nCœur de simulation déterministe sous Unity, vérifié par des tests, et un éditeur d’arbres d’évolution écrit à la main, sans framework.\nÉvolution du projet.\n- V0 – Prototype : moteur de simulation, carte mondiale interactive et mécanique de jeu.\n- V1 – Jeu solo : 9 classes de malwares, 3 arbres d’évolution et simulation des réactions mondiales.\n- V2 – Multijoueur : affrontements entre joueurs, classements et possibilité d’incarner l’humanité.\n- V3 – Écosystème Web3 : économie crypto (ZDAY coin), NFT (malwares, skins, profils, territoires) et marketplace.\nOù en est le projet. Prototype V0 en cours de conception.\nChiffres : 9 classes de malware · 3 arbres d’évolution · ≈ 141 000 mots de game design\nTechnologies : Unity, C#, JavaScript",
+  "source": {
+   "kind": "project",
+   "slug": "zeroday"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-audit-web",
+  "title": "Projet Audit web professionnel",
+  "text": "Terminé · 2026-04 → 2026-04\nPremier audit de sécurité web professionnel, autorisé, sur une infrastructure réelle.\nUn audit de sécurité web d’environ 20 heures, mené dans un cadre autorisé sur l’infrastructure réelle d’un client, de la reconnaissance au rapport technique. Aucune vulnérabilité n’a été découverte ; le client reste confidentiel.\nLa démarche. Audit en boîte noire : reconnaissance, détection du WAF, tests de filtrage via Tor, analyse du trafic avec Burp Suite et recherche guidée par l’OWASP Top 10, dont l’injection SQL.\nLes difficultés. Le WAF bloquait les tests trop visibles, et un message d’erreur unique à la connexion ne révélait pas si un compte existait.\nChiffres : ≈ 20 h d’audit\nTechnologies : Burp Suite, Tor, OWASP Top 10",
+  "source": {
+   "kind": "project",
+   "slug": "audit-web"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-rag-pdf-chatbot",
+  "title": "Projet RAG PDF Chatbot",
+  "text": "Terminé · 2026-03 → 2026-05\nChatbot RAG qui répond aux questions sur des CV en PDF, avec Llama 3.\nProjet du certificat IBM AI Developer : un chatbot qui analyse des CV et des lettres de motivation en PDF et répond à des questions précises, grâce au RAG.\nFonctionnement.\n- Chargement : le PDF est lu puis découpé en morceaux.\n- Indexation : embeddings Hugging Face, stockés dans FAISS.\n- Réponse : les passages utiles partent à Llama 3.3 sur watsonx.ai, via LangChain.\n- Interface : une page Flask pour déposer le PDF et poser ses questions.\nTechnologies : Python, LangChain, FAISS, Hugging Face, watsonx, Llama 3, Flask",
+  "source": {
+   "kind": "project",
+   "slug": "rag-pdf-chatbot"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-meeting-companion",
+  "title": "Projet Meeting Companion",
+  "text": "Terminé · 2026-03 → 2026-03\nTranscrit une réunion, puis en tire résumé, actions et tonalité.\nProjet du certificat IBM AI Developer : un assistant de réunion transcrit l’audio avec Whisper, puis en tire résumé, plan d’action et analyse de tonalité avec le modèle Granite d’IBM.\nTechnologies : Python, Whisper, Granite, Hugging Face, Gradio",
+  "source": {
+   "kind": "project",
+   "slug": "meeting-companion"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-career-coach",
+  "title": "Projet Career Coach",
+  "text": "Terminé · 2026-04 → 2026-04\nCoach de carrière IA : optimise le CV, rédige la lettre, conseille.\nProjet du certificat IBM AI Developer : un coach de carrière IA en trois onglets : adapter son CV à une offre, rédiger la lettre de motivation et répondre aux questions de carrière.\nModèle. Llama 3.2 sur IBM watsonx.ai, interface Gradio.\nTechnologies : Python, IBM watsonx, Llama 3, Gradio",
+  "source": {
+   "kind": "project",
+   "slug": "career-coach"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-assistant-translator",
+  "title": "Projet Assistant Translator",
+  "text": "Terminé · 2026-03 → 2026-04\nTraducteur vocal : parler, traduire avec Llama 3.3, réécouter.\nProjet du certificat IBM AI Developer : un traducteur vocal : IBM Watson transcrit la parole, Llama 3.3 la traduit via Groq, puis Watson lit la traduction à voix haute.\nTechnologies : Python, Groq, Llama 3, IBM Watson, Flask",
+  "source": {
+   "kind": "project",
+   "slug": "assistant-translator"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-compass",
+  "title": "Projet Compass",
+  "text": "Terminé · 2026-11 → 2026-11\nUn assistant IA qui mène une mission de conseil, du premier entretien au livrable.\nCompass assiste le consultant en IA, blockchain et cybersécurité sur une mission en 7 étapes : entretiens, diagnostic, solutions, réglementation, benchmark, POC et livrables. Il s’appuie sur les textes officiels européens, cités mot pour mot, et sur des données publiques sourcées, jamais sur la mémoire du modèle.\nRien sans source.\n- Citations : Le modèle désigne un passage ; le texte affiché est relu dans la version officielle.\n- Refus : Hors des textes, il répond que le corpus ne permet pas de conclure.\n- Confidentialité : Une mission confidentielle ne peut appeler qu’un modèle local.\nRésultats. Sur 48 questions de test gelées avant mesure, 90 % de réponses justes avec gpt-5.1 et 79 % avec un modèle local de 9B. Le POC de démonstration, un agent de lecture des commandes, est évalué sur 30 cas jamais vus : 100 % de commandes justes, mais un cas ambigu sur six accepté, d’où le verdict « pas encore ».\nChiffres : 13 textes officiels européens · 90 % de réponses justes en test\nTechnologies : Python, FastAPI, PostgreSQL, pgvector, LiteLLM, Ollama, React, TypeScript, Docker",
+  "source": {
+   "kind": "project",
+   "slug": "compass"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-fraudsignal",
+  "title": "Projet FraudSignal",
+  "text": "Terminé · 2026-11 → 2026-11\nUn pipeline LLM qui analyse les messages suspects et demande une relecture si besoin.\nFraudSignal analyse les e-mails, SMS et messages WhatsApp suspects. Gemini rend un verdict appuyé par des signaux cités dans le message, et le code décide quand un humain doit vérifier. C’est une aide à la décision, pas une preuve de fraude.\nRésultats. Sur 180 messages fictifs, F1 de 0,99 sur la fraude, contre 0,81 pour une référence TF-IDF. 34 messages partent en relecture, dont les 11 où le modèle se trompe.\nPrompt injection. Sur 48 tests de prompt injection, aucun n’a modifié le verdict.\nChiffres : 180 messages fictifs · 48 tests de prompt injection\nTechnologies : Python, Gemini, Vertex AI, FastAPI, Cloud Run, Docker, scikit-learn",
+  "source": {
+   "kind": "project",
+   "slug": "fraudsignal"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-chronox",
+  "title": "Projet Chronox",
+  "text": "En développement · MVP · 2026-10 → en cours\nUn widget Windows natif pour connaître mon temps de travail, sans cloud.\nCurieux de connaître ma moyenne d’heures travaillées, j’ai créé Chronox : un widget Windows qui compte le temps de ma session active, avec des bilans par jour, semaine, mois et année.\nComment ça marche. Écrit en C++, il enregistre le temps chaque minute. Performances mesurées sur un échantillon de 8 heures : environ 8 Mo de mémoire et 0,15 % d’un cœur.\nVision. Il pourrait ensuite reconnaître l’application au premier plan, rattacher le temps à des projets et préparer un compte rendu quotidien, relié à GitHub, l’agenda ou d’autres applications.\nTechnologies : C++, SQLite, GitHub Actions",
+  "source": {
+   "kind": "project",
+   "slug": "chronox"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-maria-agent",
+  "title": "Projet Maria Agent",
+  "text": "En développement · POC · 2026-10 → en cours\nUne plateforme d’agents IA secrétaires, conçue pour répondre au téléphone et prendre les rendez-vous.\nMaria Agent est une plateforme d’agents IA secrétaires conçue pour répondre au téléphone et prendre les rendez-vous. Le studio web et l’API Rust sont en place ; le moteur vocal y est encore simulé.\nComment ça fonctionnera. La voix de l’appelant sera transcrite en texte (STT). Un LLM analysera la demande, consultera l’agenda et rédigera la réponse, que Gradium transformera en voix (TTS). Chaque étape fonctionnera en flux continu pour répondre sans attente, et le serveur validera chaque réservation.\nVision. Chaque professionnel pourrait ensuite personnaliser le nom, la voix et la personnalité de son agent.\nTechnologies : Rust, Axum, React, TypeScript, Tailwind CSS, GitHub Actions",
+  "source": {
+   "kind": "project",
+   "slug": "maria-agent"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-generateur-otp-rcs",
+  "title": "Projet Générateur OTP RCS",
+  "text": "Terminé · 4e place · Équipe de 4 · Rôle : backend et sécurité applicative · 2026-06 → 2026-06\nBackend 2FA : codes à 6 chiffres envoyés par RCS, hachés et à essais limités.\n4e place au hackathon inter-écoles pour la conception, en 4 jours, d’un service d’authentification à deux facteurs qui envoie les codes par RCS.\nFonctionnalités.\n- Envoi : un code à 6 chiffres, envoyé par RCS avec l’API smsmode.\n- Expiration : 5 minutes de validité, 3 essais au plus.\nSécurité.\n- Stockage : seule l’empreinte SHA-256 du code est gardée.\n- Limitation : par numéro de téléphone et par adresse IP.\nMa part. Le service OTP, les accès à la base MongoDB, la limitation par IP et la validation des requêtes.\nChiffres : 4e place · 4 jours de hackathon\nTechnologies : NestJS, TypeScript, MongoDB, Docker Compose, Swagger",
+  "source": {
+   "kind": "project",
+   "slug": "generateur-otp-rcs"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-hackathon-citiz",
+  "title": "Projet Hackathon Microsoft × Citiz",
+  "text": "Terminé · 2e place · Équipe de 5 · Rôle : data engineer géospatial · 2026-10 → 2026-10\nOù ouvrir une station d’autopartage : réseau piéton de 16,6 M de nœuds.\n2e place au hackathon Epitech pour la conception d’un outil d’aide à la décision : où ouvrir des stations d’autopartage Citiz pour desservir le plus d’habitants au moindre coût.\nComment ça marche. L’outil s’appuie sur des données publiques : population, emplois, équipements, ménages sans voiture, arrêts de transport et réseau piéton OpenStreetMap de 16,6 millions de nœuds. Nous les avons extraites, nettoyées et croisées pour mesurer ce qui est accessible à 5 minutes à pied. Un modèle LightGBM utilise toutes ces données pour noter chaque zone.\nChiffres : 2e place · 1 semaine\nTechnologies : Python, Pandas, GeoPandas, OSMnx, NetworkX, SciPy, Parquet, Leaflet, Docker",
+  "source": {
+   "kind": "project",
+   "slug": "hackathon-citiz"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-chatflow",
+  "title": "Projet ChatFlow",
+  "text": "Terminé · Équipe de 4 · Rôle : backend · 2026-03 → 2026-04\nMessagerie temps réel : serveurs, salons, rôles, sur le web et en desktop.\nUne messagerie temps réel façon plateforme communautaire, sur le web et en application desktop.\nFonctionnalités.\n- Communautés : serveurs, salons, membres, rôles et invitations.\n- Messages : en temps réel, avec réactions, pièces jointes, messages privés et amis.\n- Clients : un site Next.js multilingue et une application Electron (Windows, macOS, Linux).\nArchitecture.\n- API : Express, Prisma et MySQL, documentée avec Swagger.\n- Temps réel : Socket.IO.\n- Fichiers : stockés dans MinIO.\nTechnologies : Node.js, Express, Prisma, MySQL, Socket.IO, Next.js, React, Electron, Docker, Jest",
+  "source": {
+   "kind": "project",
+   "slug": "chatflow"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-time-manager",
+  "title": "Projet Time Manager",
+  "text": "En développement · Équipe de 4 · Rôle : backend · 2026-10 → en cours\nApp de pointage : employés, équipes et indicateurs, connexion Microsoft.\nUne application de pointage pour une enseigne fictive : les employés pointent, les managers gèrent leurs équipes et suivent des indicateurs.\nFonctionnalités.\n- Pointage : arrivées, départs et corrections.\n- Connexion : par e-mail ou par Microsoft (Entra ID), sans inscription libre.\nArchitecture.\n- Services : Caddy en entrée, API NestJS, PostgreSQL, front React.\n- Déploiement : Docker, avec migrations automatiques.\nMa part.\n- Base de données : tout le schéma (utilisateurs, équipes, appartenances, pointages, corrections), avec ses migrations et ses tests.\n- API des équipes : validation, accès aux données, règles métier, droits du manager, archivage, puis les routes et le contrôleur, testés.\nTechnologies : NestJS, TypeScript, PostgreSQL, Drizzle, React, Microsoft Entra ID, Caddy, Docker Compose, Vitest",
+  "source": {
+   "kind": "project",
+   "slug": "time-manager"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-salesforce-executor",
+  "title": "Projet Code Executor",
+  "text": "Terminé · En production chez ULIT · 2026-01 → 2026-06\nÉditeur Apex dans Salesforce : chaînage de scripts, planification, logs. En production.\nOutil interne pour écrire, exécuter, enchaîner et planifier des scripts Apex directement dans Salesforce, avec la trace de chaque exécution et de chaque version. Utilisé par les équipes QA et dev d’ULIT (une vingtaine de personnes), toujours en production.\nCe qu’il fait. Erreurs localisées à la ligne, chaînage qui s’arrête au premier échec, planification, journaux téléchargeables, historique des versions, et droits Salesforce vérifiés avant chaque lecture ou écriture.\nChiffres : ≈ 20 utilisateurs\nTechnologies : Apex, Lightning Web Components, JavaScript, Tooling API, HTML, CSS",
+  "source": {
+   "kind": "project",
+   "slug": "salesforce-executor"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-kubernetes",
+  "title": "Projet Bernstein - Kubernetes",
+  "text": "Terminé · 2026-06 → 2026-06\nUne app de vote en microservices déployée sur un cluster Kubernetes multi-nœuds.\nUne application de vote en microservices, déployée sur un cluster Kubernetes multi-nœuds.\nArchitecture.\n- Vote : une interface Flask envoie les votes dans une file Redis.\n- Traitement : un worker Java les enregistre dans la base de données PostgreSQL.\n- Résultats : une application Node.js les affiche.\nDéploiement.\n- Cluster : k3d multi-nœuds, configuré entièrement en YAML.\n- Accès : Traefik route le trafic entrant ; des droits par rôle (RBAC) lui permettent seulement de lire ses règles.\n- Configuration : ConfigMaps, et un Secret pour la base.\n- Stockage : un volume persistant pour PostgreSQL.\n- Supervision : cAdvisor sur chaque nœud.\nTechnologies : Kubernetes, k3d, Traefik, PostgreSQL, Redis",
+  "source": {
+   "kind": "project",
+   "slug": "kubernetes"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-bookworm",
+  "title": "Projet Bookworm",
+  "text": "Terminé · 2026-06 → 2026-06\nAnalyse de livres Gutenberg en NLP : thèmes, personnages, résumé et fiche.\nUn outil en ligne de commande qui analyse les livres du projet Gutenberg avec du NLP et en produit une fiche de lecture.\nAnalyses.\n- Thèmes : les mots importants de chaque section (TF-IDF).\n- Entités : les personnages et les lieux, avec spaCy.\n- Résumé et livres proches : un résumé court et les livres les plus proches (similarité cosinus).\n- Fiche : tout réuni dans une fiche, avec un cache des calculs.\nTechnologies : Python, spaCy, scikit-learn, NLP",
+  "source": {
+   "kind": "project",
+   "slug": "bookworm"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-base-de-connaissance",
+  "title": "Projet Base de connaissance",
+  "text": "En continu · 2026-06 → en cours\n729 notes Obsidian : cours, méthodes de pentest et notes de projets, cyber, IA et dev.\nUne base de connaissances personnelle sous Obsidian, tenue au fil des formations et des projets : notes de cours, méthodes, cheatsheets et retours d’expérience.\nCe qu’elle couvre.\n- Cybersécurité (414 notes) : notes de cours TryHackMe et fiches de méthode pentest.\n- Projets (257 notes) : conception et suivi d’Argos, BlockTrader, ZeroDay…\n- IA (34 notes) : le parcours IBM AI Developer.\n- Salesforce et DevOps : 10 et 7 notes.\nChiffres : 729 notes\nTechnologies : Obsidian",
+  "source": {
+   "kind": "project",
+   "slug": "base-de-connaissance"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-lab-ia",
+  "title": "Projet CTF IA",
+  "text": "En développement · MVP · 2026-10 → en cours\nUn exercice de red teaming sur un vrai modèle, jouable sur ce site : 6 niveaux ouverts.\nUn exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser. Les niveaux 1 à 6 sont ouverts ; les 4 autres sont annoncés « À venir ».\nSécurité. Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.\nChiffres : 5 niveaux ouverts · 10 niveaux prévus · 39 tests du serveur\nTechnologies : React, TypeScript, Cloudflare Workers, Workers AI, D1",
+  "source": {
+   "kind": "project",
+   "slug": "lab-ia"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-ctf-blockchain",
+  "title": "Projet CTF Blockchain",
+  "text": "Terminé · 2026-11 → 2026-11\nUn CTF de smart contracts Solidity : chaque faille exploitée, corrigée et prouvée par des tests.\nTrois smart contracts Solidity volontairement vulnérables (réentrance, initialisation non protégée, hasard prévisible), chacun avec son contrat d’attaque, sa version corrigée et des tests qui prouvent les deux. Les trois niveaux se jouent sur ce site : les contrats compilés tournent sur une vraie EVM dans le navigateur.\nSécurité. Slither analyse les versions corrigées à chaque commit. Le README montre aussi ce que l’outil rate : la faille du niveau 2, une erreur de logique, ne se voit qu’à la relecture.\nChiffres : 3 failles exploitées et corrigées · 35 tests Foundry · 3 niveaux jouables sur ce site\nTechnologies : Solidity, Foundry, OpenZeppelin, React, TypeScript",
+  "source": {
+   "kind": "project",
+   "slug": "ctf-blockchain"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-ctf-du-site",
+  "title": "Projet CTF Cyber",
+  "text": "Terminé · 2026-04 → 2026-05\nCTF en 9 niveaux jouable sur ce site : attaquer une machine, puis la défendre.\nUn CTF jouable sur ce site, dans un terminal simulé. On attaque d’abord une machine fictive, de la reconnaissance à l’exploitation, puis on passe côté défense : analyser l’attaque, la contenir et durcir l’infrastructure.\nLes 9 niveaux.\n- Reconnaissance\n- Commandes Linux\n- Scan de services\n- Injection SQL\n- Mots de passe\n- Exploit MS17-010\n- SOC\n- Forensique\n- Durcissement\nChiffres : 9 niveaux · 21 commandes et outils simulés\nTechnologies : React, JavaScript",
+  "source": {
+   "kind": "project",
+   "slug": "ctf-du-site"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-argos-security-arena",
+  "title": "Projet Argos Security Arena",
+  "text": "En pause · POC · 2026-06 → en cours\nPlateforme de benchmark et d’entraînement en cybersécurité, pour les humains comme pour les agents IA.\nUne plateforme de benchmark et d’entraînement en cybersécurité, pour les humains comme pour les agents IA, sur des scénarios dont on connaît les failles, avec scores et classements.\nOù en est le projet. En pause, elle sera reprise en parallèle d’Argos pour le tester. L’interface d’entraînement existe ; le benchmark et le backend restent à développer.\nTechnologies : React, Tailwind CSS, Vitest, GitHub Actions",
+  "source": {
+   "kind": "project",
+   "slug": "argos-security-arena"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-smart-fridge",
+  "title": "Projet Smart Fridge",
+  "text": "Terminé · Équipe de 3 · 2025-12 → 2025-12\nConception d’un produit : marché, personas, risques, budget et planning.\nLe pilotage de la conception d’un réfrigérateur connecté, du marché au planning.\nLivrables.\n- Cadrage : brainstorming et présentation du projet.\n- Utilisateurs : personas de l’équipe et du client.\n- Marché : analyses SWOT et PESTEL.\n- Pilotage : indicateurs, cartographie des risques, budget et ressources.\n- Planning : diagramme de Gantt, avec les risques.\nTechnologies : Gestion de projet",
+  "source": {
+   "kind": "project",
+   "slug": "smart-fridge"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-platino",
+  "title": "Projet Platino",
+  "text": "Terminé · Équipe de 4 · Rôle : backend · 2025-10 → 2025-10\nJob board étudiant : comptes, profils, candidatures, API Express.\nPlateforme d’offres d’emploi pour étudiants : comptes, profils, candidatures et favoris, API Express et PostgreSQL.\nFonctionnalités.\n- Profil : informations, bio, compétences et CV.\n- Offres : consulter, postuler, suivre ses candidatures et ses favoris.\nMa part.\n- API : les modèles, les contrôleurs et les routes, sur PostgreSQL.\nTechnologies : Express, PostgreSQL, Tailwind CSS",
+  "source": {
+   "kind": "project",
+   "slug": "platino"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-popeye",
+  "title": "Projet POPEYE",
+  "text": "Terminé · 2025-11 → 2025-11\nUne app de vote en microservices, orchestrée avec Docker Compose.\nApplication web de vote en microservices, orchestrée avec Docker Compose.\nArchitecture.\n- Vote : une interface web envoie les votes dans Redis.\n- Traitement : un worker les enregistre dans la base de données PostgreSQL.\n- Résultats : une seconde interface les affiche.\nTechnologies : Docker, Docker Compose, Redis, PostgreSQL",
+  "source": {
+   "kind": "project",
+   "slug": "popeye"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-my-marvin",
+  "title": "Projet My_Marvin",
+  "text": "Terminé · 2025-11 → 2025-11\nJenkins entièrement configuré par le code (JCasC, Job DSL), en Docker.\nInstance Jenkins conteneurisée, configurée entièrement par le code (JCasC, Job DSL).\nJobs. Les jobs sont créés par un script Job DSL en Groovy.\nTechnologies : Jenkins, Groovy, Docker",
+  "source": {
+   "kind": "project",
+   "slug": "my-marvin"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-vaultborn",
+  "title": "Projet Vaultborn",
+  "text": "Terminé · Équipe de 3 · 2025-10 → 2025-10\nAction-RPG 2D en Java : 7 classes jouables, mondes connectés, sauvegarde.\nAction-RPG 2D en Java : 7 classes jouables, mondes interconnectés, inventaire et sauvegarde, architecture en patterns (Factory, World, Screen).\nContenu.\n- 7 classes jouables : guerriers, archer et mages, chacun avec ses statistiques.\n- Mondes : une forêt et un enfer, reliés par des portes.\n- Progression : niveaux, inventaire et sauvegarde automatique.\nTechnologies : Java, LibGDX",
+  "source": {
+   "kind": "project",
+   "slug": "vaultborn"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-cyberpong",
+  "title": "Projet CyberPong",
+  "text": "Terminé · 2025-10 → 2025-10\nMon premier jeu vidéo : un Pong futuriste où 7 virus déforment la partie.\nMon premier jeu vidéo, en Python. Une introduction scénarisée façon terminal de hacker « infecte » le jeu ; ensuite, à chaque niveau, un nouveau virus change les règles.\nLes 7 virus. Les raquettes rétrécissent, la balle accélère, l’écran tremble, un mur apparaît au milieu… Chaque virus a sa musique.\nTechnologies : Python, Pygame",
+  "source": {
+   "kind": "project",
+   "slug": "cyberpong"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-unit-converter",
+  "title": "Projet Unit Converter",
+  "text": "Terminé · 2025-09 → 2025-09\nConvertisseur d’unités en Python : 8 catégories, en terminal et en interface.\nUn outil Python qui convertit une valeur et affiche le résultat dans toutes les autres unités de sa catégorie à la fois, en terminal ou dans une interface Tkinter.\nLes 8 catégories. Température, masse, longueur, temps, volume, surface, vitesse et stockage.\nTechnologies : Python, Tkinter",
+  "source": {
+   "kind": "project",
+   "slug": "unit-converter"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-ai-voice-assistant",
+  "title": "Projet AI Voice Assistant",
+  "text": "Terminé · 2026-03 → 2026-03\nAssistant vocal : la voix avec Watson, les réponses avec Llama 3 via Groq.\nProjet du certificat IBM AI Developer : un assistant vocal : IBM Watson reconnaît et synthétise la voix, Llama 3.3 répond via Groq.\nTechnologies : Python, Flask, Groq, IBM Watson",
+  "source": {
+   "kind": "project",
+   "slug": "ai-voice-assistant"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "projet-llm-context-wrapper",
+  "title": "Projet LLM Context Wrapper",
+  "text": "Terminé · 2026-03 → 2026-03\nDonner une mémoire de conversation à un modèle Hugging Face.\nProjet du certificat IBM AI Developer : une surcouche Python à Hugging Face Transformers qui garde l’historique de conversation du modèle Blenderbot.\nFonctionnement.\n- Modèle : Blenderbot 400M, chargé avec Hugging Face Transformers.\n- Mémoire : l’historique est renvoyé au modèle à chaque tour.\n- Pipeline : tokenisation, inférence, puis décodage.\nTechnologies : Python, Transformers, PyTorch",
+  "source": {
+   "kind": "project",
+   "slug": "llm-context-wrapper"
+  },
+  "node": "projects"
+ },
+ {
+  "id": "labs",
+  "title": "Labs et CTF du portfolio",
+  "text": "CTF Cyber : Un CTF jouable dans le navigateur, en 9 niveaux, et mes write-ups de pentest.\n- Reconnaissance : Linux, réseau, scan et énumération\n- Exploitation : Web et injection SQL, hashs et SSH, élévation de privilèges\n- Défense : SIEM, forensique, durcissement WAF, firewall et IDS\n- Cyber : 9 niveaux\n- IA : 10 niveaux\n- Blockchain : 3 niveaux\n25 write-ups de pentest publiés sur JN13012/Cyber-Write-ups.",
+  "source": {
+   "kind": "section",
+   "node": "lab"
+  },
+  "node": "lab"
+ },
+ {
+  "id": "parcours-1",
+  "title": "Parcours : Master of Science - Architecte des systèmes d’information",
+  "text": "Master of Science - Architecte des systèmes d’information — Epitech (2026 – 2028 · diplôme prévu en 2028)\nEn cours · 1re année de master\nMaster informatique Bac+5 : une pédagogie par projets, au plus près des conditions de l’entreprise, pour devenir expert de sa spécialité.\n- En alternance : 4 jours en entreprise, 1 jour à l’école. Entreprise d’accueil recherchée.\n- Concevoir, déployer et piloter des projets techniques : gestion de projet, qualité, méthodes Agile.\n- Projet de fin d’études sur un an et demi : de l’analyse du besoin et du design thinking jusqu’à la production.\n- Anglais technique, pour travailler dans un environnement international.\n- Spécialisation à choisir en janvier 2027.",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "parcours-2",
+  "title": "Parcours : Développeur full-stack Salesforce",
+  "text": "Développeur full-stack Salesforce — ULIT (01/2026 – 06/2026)\nStage · 6 mois\nDéveloppement sur Salesforce : applications Apex, Lightning Web Components et JavaScript, et un éditeur de scripts interne utilisé en production.\n- Éditeur de scripts interne : exécution, historique, sauvegarde, versioning, planification et suivi des logs.\n- Résolution de tickets : corrections, évolutions fonctionnelles, traitement des données et des processus métier.\n- Mise en place de tests unitaires.",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "parcours-3",
+  "title": "Parcours : Pré-MSc",
+  "text": "Pré-MSc — Epitech (09/2025 – 2026)\nAnnée préparatoire au Master of Science.\n- La « piscine » : quatre mois d’immersion intensive dans le code pour poser les bases de la programmation.\n- Développement en Python et en Java, développement web.\n- Initiation au DevOps, à l’IA, à la data et à la cybersécurité.",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "parcours-4",
+  "title": "Parcours : Investissement et veille crypto",
+  "text": "Investissement et veille crypto — Personnel (Depuis 2022)\nActivité personnelle\nAprès le minage, je reste investi à titre personnel et je suis de près l’écosystème crypto : validation Ethereum, évolutions des protocoles, sécurité, régulation et trading.",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "parcours-5",
+  "title": "Parcours : Infrastructure de minage",
+  "text": "Infrastructure de minage — Indépendant (2018 – 09/2022)\nConception, assemblage et exploitation de fermes de minage (Ethereum avant le passage au Proof-of-Stake, Bitcoin, Monero, Raptoreum, Chia…).\n- Administration et supervision sous HiveOS, Braiins OS, Linux et Windows ; automatisation des redémarrages, mises à jour et gestion d’erreurs.\n- Optimisation des performances, de la consommation et du refroidissement (overclocking, undervolting).\n- Optimisation des stratégies de minage sur Ethereum : dual mining, Flashbots et Maximal Extractable Value (MEV).\n- Diagnostic des pannes et maintenance du matériel.",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "parcours-6",
+  "title": "Parcours : Technicien mécanique - compétition et maintenance",
+  "text": "Technicien mécanique - compétition et maintenance — G-Drive Racing · Wärtsilä · Renault (2017 – 07/2025)\nMécanique en compétition, puis en maintenance industrielle et en atelier automobile.\n- G-Drive Racing : championnat du monde d’endurance 2017, 1re place en LMP2 aux 6 Heures de Spa-Francorchamps (Belgique, 6 mai 2017) et participation aux 24 Heures du Mans. Responsable des pneumatiques sur prototype LMP2 (pressions, préchauffage, préparation des trains de pneus) et ravitaillement en carburant lors des arrêts aux stands.\n- Wärtsilä : contrôle et remise en service de pièces de moteurs marins et de groupes électrogènes.\n- Renault : diagnostic et réparation automobile.",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "parcours-7",
+  "title": "Parcours : Préparateur et développeur de véhicules de compétition (Bac+2)",
+  "text": "Préparateur et développeur de véhicules de compétition (Bac+2) — École de la Performance (2017)\nAlternance\nFormation en alternance de technicien de compétition : préparer, optimiser et régler une voiture de course, de l’atelier jusqu’au circuit.\n- Moteur et boîte de vitesses : préparation et optimisation pour la performance.\n- Cartographie : temps d’injection, richesse, avance à l’allumage.\n- Châssis et suspensions : réglages pour adapter la voiture au circuit et au pilote.\n- Mise en pratique en entreprise et en conditions de course.",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "parcours-8",
+  "title": "Parcours : Formation militaire",
+  "text": "Formation militaire — Armée de terre (2014 – 2016)\nDe la préparation commando à l’engagement comme militaire du rang : rigueur, endurance et esprit d’équipe en conditions exigeantes.\n- Préparation militaire commando, puis stage au Centre national d’entraînement commando (CNEC) de Mont-Louis : franchissement, rusticité, autonomie.\n- Engagement et formation initiale de militaire du rang au 2e Régiment d’infanterie de marine (2e RIMa).",
+  "source": {
+   "kind": "section",
+   "node": "parcours"
+  },
+  "node": "parcours"
+ },
+ {
+  "id": "certifications-apercu",
+  "title": "Toutes les certifications et certificats",
+  "text": "- Jr Penetration Tester (TryHackMe, 2026-10-07) : Parcours\n- Security Engineer (TryHackMe, 2026-10-18) : Parcours\n- SOC Level 1 (TryHackMe, 2026-11-16) : Parcours\n- DevSecOps (TryHackMe, 2026-10-26) : Parcours\n- AI Security (TryHackMe, 2026-11-26) : Parcours\n- Supercharging Your Pentesting With AI (TryHackMe, 2026-09-30) : Atelier\n- Cyber Security 101 (SEC1) (TryHackMe, 2026-05-24) : Examen\n- Pre Security (SEC0) (TryHackMe, 2026-05-19) : Examen\n- Pre Security (TryHackMe, 2026-04-14) : Parcours\n- Cyber Security 101 (TryHackMe, 2025-10-14) : Parcours\n- IBM AI Developer (IBM · Coursera, 2026-04-08) : Certificat professionnel\n- Generative AI: Elevate your Software Development Career (IBM · Coursera, 2026-04-08) : Cours\n- Building Generative AI-Powered Applications with Python (IBM · Coursera, 2026-03-29) : Cours\n- Developing AI Applications with Python and Flask (IBM · Coursera, 2026-01-18) : Cours\n- Python for Data Science, AI & Development (IBM · Coursera, 2025-12-28) : Cours\n- Introduction to HTML, CSS, & JavaScript (IBM · Coursera, 2025-12-15) : Cours\n- Introduction to Software Engineering (IBM · Coursera, 2025-12-06) : Cours\n- Generative AI: Prompt Engineering Basics (IBM · Coursera, 2025-12-07) : Cours\n- Generative AI: Introduction and Applications (IBM · Coursera, 2025-12-06) : Cours\n- Introduction to Artificial Intelligence (AI) (IBM · Coursera, 2025-12-03) : Cours",
+  "source": {
+   "kind": "section",
+   "node": "certifications"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-jr-penetration-tester",
+  "title": "Certification Jr Penetration Tester",
+  "text": "Jr Penetration Tester — TryHackMe, 2026-10-07 · Parcours · HARD · 96 h\nLe parcours pentest le plus complet de TryHackMe, dans sa version refaite en 2026 (89 salles, 17 modules). Il prépare à la certification PT1.\n- Reconnaissance : passive et active, scan avec Nmap\n- Web : Burp Suite et OWASP Top 10 2025 : SQLi, XSS, CSRF, SSRF, IDOR, inclusion de fichiers, injection de commandes, API\n- Exploitation : recherche de CVE, Metasploit et shells, attaques de mots de passe\n- Élévation de privilèges : Linux et Windows\n- Active Directory : énumération, collecte d’identifiants, mouvement latéral, pivot\n- IA : pentest de modèles de langage (LLM)\n- Méthode : scripts Python, rédaction de rapport, challenges complets de la reconnaissance à la compromission",
+  "source": {
+   "kind": "credential",
+   "id": "thm-jr-penetration-tester"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-security-engineer",
+  "title": "Certification Security Engineer",
+  "text": "Security Engineer — TryHackMe, 2026-10-18 · Parcours · EASY · 65 h\nParcours d’ingénierie sécurité, côté défense : concevoir, durcir et surveiller des systèmes.\n- Réseaux et systèmes : sécurité des réseaux, durcissement des systèmes\n- Développement sécurisé : SSDLC, tests SAST et DAST, sécurité des API\n- Menaces : modélisation des menaces\n- Risques : gestion des vulnérabilités et des risques\n- Incidents : réponse à incident",
+  "source": {
+   "kind": "credential",
+   "id": "thm-security-engineer"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-soc-level-1",
+  "title": "Certification SOC Level 1",
+  "text": "SOC Level 1 — TryHackMe, 2026-11-16 · Parcours · EASY · 66 h\nParcours d’analyste SOC de niveau 1 : surveiller, trier et traiter les alertes.\n- Alertes : tri et qualification\n- Phishing : analyse d’e-mails suspects\n- Réseau : analyse du trafic\n- Postes : surveillance Windows et Linux\n- SIEM : investigation dans Splunk\n- Incidents : réponse à incident",
+  "source": {
+   "kind": "credential",
+   "id": "thm-soc-level-1"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-devsecops",
+  "title": "Certification DevSecOps",
+  "text": "DevSecOps — TryHackMe, 2026-10-26 · Parcours · MEDIUM · 27 h\nIntégrer la sécurité à chaque étape de la chaîne de livraison logicielle : 5 modules, 18 labs pratiques.\n- Développement sécurisé : cycle de développement sécurisé, culture DevSecOps\n- Sécurité du pipeline : outils et configurations de la chaîne CI/CD\n- Tests dans le pipeline : gestion des dépendances, tests SAST et DAST\n- Conteneurs : fonctionnement, failles et durcissement\n- Infrastructure as Code : sur site et dans le cloud",
+  "source": {
+   "kind": "credential",
+   "id": "thm-devsecops"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-ai-security",
+  "title": "Certification AI Security",
+  "text": "AI Security — TryHackMe, 2026-11-26 · Parcours · MEDIUM · 20 h\nParcours de sécurité de l’IA (25 salles, 5 modules), côté attaque et défense. Il prépare à la certification AI1.\n- Fondamentaux : modèles, données et ingénierie de prompts\n- Attaque : injection de prompt et failles des LLM, selon l’OWASP LLM Top 10\n- Défense : modélisation des menaces, empoisonnement des données, chaîne d’approvisionnement des modèles\n- RAG : sécurité des systèmes de génération augmentée\n- Investigation : reconnaissance de systèmes d’IA, forensique",
+  "source": {
+   "kind": "credential",
+   "id": "thm-ai-security"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-supercharging-pentesting-ai",
+  "title": "Certification Supercharging Your Pentesting With AI",
+  "text": "Supercharging Your Pentesting With AI — TryHackMe, 2026-09-30 · Atelier · MEDIUM · 5 h\nAtelier animé par Lucas Romano : responsable SOC chez Cequence, chercheur de la Synack Red Team, ancien analyste à la NSA.\nObjectif : construire un agent IA capable de mener un test d’intrusion, de la reconnaissance à l’exploitation.\n- Donner à l’agent des outils de pentest : sqlmap, serveur MCP de Kali…\n- Répartir le travail entre sous-agents pour préserver le contexte\n- Choisir le modèle selon la tâche et son coût\n- Utiliser en local, avec Ollama, un modèle non censuré pour le pentest : Qwen 3.8 27B\n- Enchaîner reconnaissance, exploitation, chaînage des failles et revue\n- Vérifier l’efficacité des prompts, contourner des garde-fous et durcir les siens\n- Mettre en pratique dans des labs, puis un CTF",
+  "source": {
+   "kind": "credential",
+   "id": "thm-supercharging-pentesting-ai"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-sec1",
+  "title": "Certification Cyber Security 101 (SEC1)",
+  "text": "Cyber Security 101 (SEC1) — TryHackMe, 2026-05-24 · Examen · MEDIUM\nExamen pratique en scénarios sur 7 domaines, à mener sur une fenêtre de 24 h.\n630 / 700 (90 %) · terminé en 9 h 55\n- Réseau : analyse de captures (DNS, FTP, IMAP, TCP), identifiants en clair\n- Systèmes : audit de configuration Linux et Windows (droits, services, tâches planifiées, journaux)\n- Pentest web : énumération, injection SQL, API exposées, upload de fichiers\n- Mots de passe : brute force et cassage (Hydra, John the Ripper, Hashcat)\n- SOC : journaux de pare-feu, alertes et règle Snort, réponse à incident\n- Malware : analyse statique et extraction d’IOC (CAPA, FLOSS)",
+  "source": {
+   "kind": "credential",
+   "id": "thm-sec1"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-sec0",
+  "title": "Certification Pre Security (SEC0)",
+  "text": "Pre Security (SEC0) — TryHackMe, 2026-05-19 · Examen · INTRO\nExamen d’entrée en cybersécurité sur six domaines : fonctionnement d’un ordinateur, systèmes d’exploitation, bases du logiciel, réseaux, web, attaques et défenses.\n540 / 600 (90 %) · terminé en 1 h 58",
+  "source": {
+   "kind": "credential",
+   "id": "thm-sec0"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-pre-security",
+  "title": "Certification Pre Security",
+  "text": "Pre Security — TryHackMe, 2026-04-14 · Parcours · INTRO · 20 h\nLes fondamentaux avant la sécurité, pour comprendre ce qu’on protège.\nPremière version du parcours terminée en 09/2025 (8 h). Refait en entier après sa refonte par TryHackMe : nouvelle version terminée le 14/04/2026.\n- Réseaux : fonctionnement des réseaux et d’Internet\n- Web : fonctionnement du web\n- Systèmes : Linux et Windows\n- Sécurité : principes de l’attaque et de la défense",
+  "source": {
+   "kind": "credential",
+   "id": "thm-pre-security"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-thm-cyber-security-101",
+  "title": "Certification Cyber Security 101",
+  "text": "Cyber Security 101 — TryHackMe, 2025-10-14 · Parcours · EASY · 46 h\nLe tronc commun de TryHackMe : les bases de l’attaque comme de la défense.\n- Systèmes : administration Linux et Windows, Active Directory\n- Réseau : analyse réseau, pare-feu et IDS/IPS\n- Cryptographie : chiffrement et attaques de mots de passe\n- Attaque : exploitation de vulnérabilités web et système\n- Défense : réponse à incident et analyse forensique",
+  "source": {
+   "kind": "credential",
+   "id": "thm-cyber-security-101"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-ibm-ai-developer",
+  "title": "Certification IBM AI Developer",
+  "text": "IBM AI Developer — IBM · Coursera, 2026-04-08 · Certificat professionnel · MEDIUM · 149 h\nCertificat professionnel IBM de 10 cours : créer des applications web et des solutions d’IA générative avec Python.\n- Développement : HTML, CSS, JavaScript, Python et Flask, cycle de vie du logiciel\n- Data : Python pour la data science : Pandas, NumPy, API, web scraping\n- IA générative : concepts, prompt engineering, LLM, RAG avec LangChain\n- Projets : analyse de sentiments, légendes d’images, chatbot, assistant vocal, compte rendu de réunion, traducteur vocal",
+  "source": {
+   "kind": "credential",
+   "id": "ibm-ai-developer"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-ai-for-developers",
+  "title": "Certification Generative AI: Elevate your Software Development Career",
+  "text": "Generative AI: Elevate your Software Development Career — IBM · Coursera, 2026-04-08 · Cours · MEDIUM · 24 h\nL’IA générative appliquée à tout le travail du développeur, de la conception à la mise en production.\n- Bases : environnement de développement avec l’IA, prompts, chatbot avec l’API OpenAI\n- Conception : diagrammes d’architecture, schéma de base de données, prototypes web\n- Workflows : revue de code, génération de tests, documentation, Dockerfiles, CI/CD et sécurité\n- Agents : agents IA, RAG avec LangChain, vibe coding\n- Projet final : CodeCraftHub, une plateforme d’apprentissage pour développeurs",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-ai-for-developers"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-ai-powered-apps",
+  "title": "Certification Building Generative AI-Powered Applications with Python",
+  "text": "Building Generative AI-Powered Applications with Python — IBM · Coursera, 2026-03-29 · Cours · MEDIUM · 14 h\nUne application d’IA générative par module, en Python. Six sont publiées sur GitHub et présentées dans les projets.\n- Chatbot : conversation avec mémoire sur un LLM open source (Blenderbot, Hugging Face)\n- Voix : un assistant vocal, avec la reconnaissance et la synthèse d’IBM Watson et les réponses de Llama 3 via Groq\n- Réunions : transcription avec Whisper, résumé et actions par un LLM sur watsonx\n- Documents : questions sur des CV en PDF avec le RAG (LangChain, FAISS, Llama 3)\n- Traduction : un traducteur vocal qui écoute, traduit avec un LLM puis lit la traduction\n- Coach : CV adapté, lettre de motivation et conseils (Llama 3.2 sur watsonx, Gradio)\n- Image : légendes de photos générées (BLIP, Gradio)",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-ai-powered-apps"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-ai-apps-flask",
+  "title": "Certification Developing AI Applications with Python and Flask",
+  "text": "Developing AI Applications with Python and Flask — IBM · Coursera, 2026-01-18 · Cours · MEDIUM · 13 h\nDévelopper, tester et déployer des applications d’IA avec Python et Flask.\n- Code Python : modules et packages, style PEP 8, analyse statique, tests unitaires\n- Web : applications Flask et API REST : routes, GET et POST, erreurs, CRUD, déploiement\n- IA : analyse de sentiments et détecteur d’émotions avec IBM Watson",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-ai-apps-flask"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-python-data-science",
+  "title": "Certification Python for Data Science, AI & Development",
+  "text": "Python for Data Science, AI & Development — IBM · Coursera, 2025-12-28 · Cours · EASY · 25 h\nPython, des bases jusqu’à la collecte et l’analyse de données.\n- Bases : variables, structures de données, boucles, fonctions, classes\n- Données : fichiers CSV, JSON et texte, analyse avec Pandas et NumPy\n- Collecte : API REST et web scraping\n- Outils : notebooks Jupyter, scripts d’automatisation",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-python-data-science"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-frontend-basics",
+  "title": "Certification Introduction to HTML, CSS, & JavaScript",
+  "text": "Introduction to HTML, CSS, & JavaScript — IBM · Coursera, 2025-12-15 · Cours · INTRO · 15 h\nLes bases du développement web côté navigateur.\n- HTML : structure des pages, éléments HTML5\n- CSS : mise en forme et mise en page\n- JavaScript : interactivité et manipulation du DOM\n- Projet final : un site portfolio",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-frontend-basics"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-software-engineering",
+  "title": "Certification Introduction to Software Engineering",
+  "text": "Introduction to Software Engineering — IBM · Coursera, 2025-12-06 · Cours · INTRO · 15 h\nLes principes de l’ingénierie logicielle, du cycle de vie au code.\n- Cycle de vie : SDLC et méthodologies de développement\n- Développement : front-end, back-end, environnements de développement\n- Programmation : bases de la programmation\n- Architecture : conception logicielle, design patterns, UML",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-software-engineering"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-prompt-engineering",
+  "title": "Certification Generative AI: Prompt Engineering Basics",
+  "text": "Generative AI: Prompt Engineering Basics — IBM · Coursera, 2025-12-07 · Cours · INTRO · 9 h\nÉcrire des prompts clairs qui donnent des réponses fiables.\n- Techniques : zero-shot, few-shot, Chain-of-Thought, Tree-of-Thought\n- Méthodes : Interview Pattern et Playoff Method pour affiner les réponses\n- Évaluation : juger la justesse et l’utilité des réponses\n- Usages : prompts pour le texte, l’image et le multimodal",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-prompt-engineering"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-genai-introduction",
+  "title": "Certification Generative AI: Introduction and Applications",
+  "text": "Generative AI: Introduction and Applications — IBM · Coursera, 2025-12-06 · Cours · INTRO · 8 h\nCe qu’est l’IA générative, ce qu’elle sait faire et avec quels outils.\n- Concepts : fonctionnement et capacités des modèles génératifs\n- Usages : texte, code, image, audio et vidéo\n- Outils : panorama des outils et cas d’usage par secteur",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-genai-introduction"
+  },
+  "node": "certifications"
+ },
+ {
+  "id": "certification-coursera-introduction-to-ai",
+  "title": "Certification Introduction to Artificial Intelligence (AI)",
+  "text": "Introduction to Artificial Intelligence (AI) — IBM · Coursera, 2025-12-03 · Cours · INTRO · 14 h\nLes fondamentaux de l’IA et de ses usages.\n- Concepts : machine learning, deep learning, réseaux de neurones, IA générative\n- Domaines : applications de l’IA par domaine\n- Entreprises : transformation des métiers et des carrières\n- Éthique : enjeux, risques et IA responsable",
+  "source": {
+   "kind": "credential",
+   "id": "coursera-introduction-to-ai"
+  },
+  "node": "certifications"
+ }
+]

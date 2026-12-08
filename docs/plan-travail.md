@@ -161,11 +161,12 @@ Créer une ressource distante (binding, base D1) demande l’accord de Jérémie
   [`conception-assistant.md`](conception-assistant.md) (8 décembre) :
   - [x] Écrire le document de conception.
   - [ ] Valider les décisions proposées (modèle, quotas, journaux, mention publique).
-  - [ ] Corpus généré depuis `src/content` et ses tests.
-  - [ ] Module commun `server/ai/`, sans changement de comportement du Lab.
-  - [ ] Route `/api/assistant` sur la préversion, tests avec modèle simulé.
-  - [ ] Banc de test sur le vrai modèle, résultats dans le document.
-  - [ ] Branchement du chat, puis du réseau du Hero.
+  - [x] Corpus généré depuis `src/content` et ses tests (`npm run assistant:corpus`, 8 décembre).
+  - [x] Module commun `server/ai/`, sans changement de comportement du Lab (ses tests passent).
+  - [x] Route `/api/assistant` ouverte en local et sur la préversion, tests avec modèle simulé.
+  - [x] Branchement du chat et du réseau du Hero, vérifié en local sur le vrai modèle (8 décembre).
+  - [ ] Migration `0003_assistant.sql` sur la base distante, avec l’accord de Jérémie, avant tout essai sur la préversion.
+  - [ ] Banc de test complet sur le vrai modèle, résultats dans le document.
   - [ ] Contrôle sécurité, puis mise en production quand Jérémie le décide.
 
 **Terminé quand** le chat ne répond plus « revenez plus tard ».

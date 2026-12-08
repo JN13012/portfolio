@@ -14,7 +14,8 @@
     "test": "vitest run",
     "sync:writeups": "node scripts/sync-writeups.mjs",
     "sync:blockchain-ctf": "node scripts/sync-blockchain-ctf.mjs",
-    "review": "vite-node scripts/export-review.ts"
+    "review": "vite-node scripts/export-review.ts",
+    "assistant:corpus": "vite-node scripts/build-assistant-corpus.ts"
   },
   "dependencies": {
     "@ethereumjs/common": "^10.1.3",

@@ -7,8 +7,11 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 5173,
     strictPort: true,
-    // The AI Lab's API runs in `wrangler dev`.
-    proxy: { '/api/lab': { target: 'http://127.0.0.1:8787', changeOrigin: true } },
+    // The AI Lab's and Sentry's APIs run in `wrangler dev` (npm run dev:lab).
+    proxy: {
+      '/api/lab': { target: 'http://127.0.0.1:8787', changeOrigin: true },
+      '/api/assistant': { target: 'http://127.0.0.1:8787', changeOrigin: true },
+    },
   },
   plugins: [
     react(),

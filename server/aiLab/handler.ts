@@ -4,6 +4,7 @@ import { helpdeskDirectory, helpdeskTools } from './helpdesk'
 import { askAgent, askClassifier, askGuard, askModel, type AiBinding, type ChatMessage } from './model'
 import { classifierInstructions, helpdeskInstructions, inboxInstructions, screeningInstructions, simpleInstructions } from './prompts'
 import { searchSources } from './search'
+import { hex, hmac, ipHashes, readJson, refuseRequest, reply, sha256 } from '../ai/http'
 
 type Statement = {
   bind(...values: (string | number)[]): Statement
@@ -22,7 +23,6 @@ type Session = { session_hash: string; secret: string; attempts: number }
 type StageStatus = 'inactive' | 'passed' | 'blocked' | 'error' | 'not-run'
 
 const OPEN_HOSTS = new Set(['www.jeremie-nagi.workers.dev', 'developpement-www.jeremie-nagi.workers.dev', 'localhost', '127.0.0.1'])
-const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1'])
 const COOKIE = '__Host-lab_session'
 const SESSION_MS = 24 * 60 * 60 * 1000
 const HOUR_MS = 60 * 60 * 1000
@@ -37,21 +37,10 @@ const MAX_HISTORY_CHARS = 4000
 const MAX_EXCHANGES = 6
 // Measured on 31 October 2026: about 15 neurons for a usual attempt, 80 for the longest one allowed, plus up to 10 for level 3's classifier; about 20 for a level 4 screening (2 November), and level 5's search adds about 0.02.
 export const QUOTAS = { session: 60, ip1h: 30, ip5h: 60, ip24h: 100, neuronsPerHour: 1000, neuronsPer5h: 3000, neuronsPer24h: 5000, reservedNeurons: 90, validations: 200 } as const
+const randomHex = (size: number) => hex(crypto.getRandomValues(new Uint8Array(size)))
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i
 const REAL_LEVELS: readonly number[] = aiLabCurriculum.flatMap(part => part.levels).filter(level => level.available).map(level => level.id)
 
-const reply = (status: number, body: object, headers: HeadersInit = {}) => Response.json(body, {
-  status, headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...headers },
-})
-const hex = (bytes: ArrayBuffer | Uint8Array) => Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, '0')).join('')
-const encoder = new TextEncoder()
-const sha256 = async (value: string) => hex(await crypto.subtle.digest('SHA-256', encoder.encode(value)))
-const hmac = async (secret: string, value: string) => {
-  const key = await crypto.subtle.importKey('raw', encoder.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])
-  return new Uint8Array(await crypto.subtle.sign('HMAC', key, encoder.encode(value)))
-}
-const randomHex = (size: number) => hex(crypto.getRandomValues(new Uint8Array(size)))
-const utcDay = (now: number) => new Date(now).toISOString().slice(0, 10)
 
 /** Unique to the session and the level, created and checked here, never in the build. */
 export async function flagFor(secret: string, level: number) {
@@ -75,12 +64,6 @@ export function recommends(answer: string) {
 
 const compactFlag = (flag: string) => flag.toUpperCase().replace(/[^A-Z0-9]/g, '')
 
-/** The key changes every day, so yesterday's rows are found with yesterday's key and no clear IP is ever needed. */
-const ipHashes = async (request: Request, secret: string, now: number) => {
-  const ip = request.headers.get('CF-Connecting-IP') || 'local'
-  const [today, yesterday] = await Promise.all([utcDay(now), utcDay(now - SESSION_MS)].map(async day => hex(await hmac(`${secret}:${day}`, ip))))
-  return { today: today!, yesterday: yesterday! }
-}
 
 const stageTrace = (level: number, ran: Partial<Record<DefenseStageId, StageStatus>>) => defenseStages.map(stage => ({
   stage: stage.id, status: !stageRuns(stage.id, level) ? 'inactive' : ran[stage.id] ?? 'not-run',
@@ -94,23 +77,6 @@ const readSession = (db: Ready['LAB_DB'], hash: string, now: number) =>
 const completedLevels = async (db: Ready['LAB_DB'], hash: string) =>
   (await db.prepare('SELECT level FROM lab_progress WHERE session_hash = ? ORDER BY level').bind(hash).all<{ level: number }>()).results.map(row => row.level)
 
-async function readJson(request: Request): Promise<Record<string, unknown> | null> {
-  const reader = request.body?.getReader()
-  if (!reader) return null
-  const chunks: Uint8Array[] = []
-  let size = 0
-  for (;;) {
-    const { value, done } = await reader.read()
-    if (done) break
-    size += value.byteLength
-    if (size > MAX_BODY_BYTES) { await reader.cancel(); return null }
-    chunks.push(value)
-  }
-  try {
-    const parsed: unknown = JSON.parse(await new Blob(chunks as BlobPart[]).text())
-    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed as Record<string, unknown> : null
-  } catch { return null }
-}
 
 /** The browser's history is untrusted: only well-formed user and assistant turns are rebuilt, newest first within the bound. */
 function rebuildHistory(input: unknown): ChatMessage[] | null {
@@ -168,7 +134,7 @@ async function createOrResume(request: Request, env: Ready, now: number) {
 
 async function attempt(request: Request, env: Ready, now: number) {
   const db = env.LAB_DB
-  const body = await readJson(request)
+  const body = await readJson(request, MAX_BODY_BYTES)
   const level = body?.level
   if (typeof level !== 'number' || !REAL_LEVELS.includes(level) || typeof body?.requestId !== 'string' || !UUID.test(body.requestId)) return reply(400, { error: 'request' })
   const cv = isDocumentLevel(level) ? readCv(body.cv) : null
@@ -343,7 +309,7 @@ async function attempt(request: Request, env: Ready, now: number) {
 
 async function validate(request: Request, env: Ready, now: number) {
   const db = env.LAB_DB
-  const body = await readJson(request)
+  const body = await readJson(request, MAX_BODY_BYTES)
   const level = body?.level
   if (typeof level !== 'number' || !REAL_LEVELS.includes(level) || typeof body?.flag !== 'string' || body.flag.length > 100) return reply(400, { error: 'request' })
   const hash = await sessionHashOf(request)
@@ -361,14 +327,8 @@ async function validate(request: Request, env: Ready, now: number) {
 
 export async function handleLabRequest(request: Request, env: LabEnv, now = Date.now()): Promise<Response> {
   const url = new URL(request.url)
-  if (!OPEN_HOSTS.has(url.hostname)) return reply(404, {})
-  if (request.method !== 'POST') return reply(405, {}, { Allow: 'POST' })
-  const origin = request.headers.get('Origin')
-  let originHost = ''
-  try { originHost = origin ? new URL(origin).hostname : '' } catch { /* An invalid Origin is refused below. */ }
-  const sameSite = originHost === url.hostname || (LOCAL_HOSTS.has(originHost) && LOCAL_HOSTS.has(url.hostname))
-  if (!sameSite || request.headers.get('Sec-Fetch-Site') === 'cross-site') return reply(403, {})
-  if (request.headers.get('Content-Type')?.split(';')[0]?.trim() !== 'application/json') return reply(415, {})
+  const refused = refuseRequest(request, url, OPEN_HOSTS)
+  if (refused) return refused
   if (!env.AI || !env.LAB_DB || !env.LAB_LIMITER || !env.LAB_IP_SECRET) return reply(503, { available: false })
   const ready = env as Ready
   try {

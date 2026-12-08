@@ -258,4 +258,19 @@ export const assistantUi = {
     en: 'Free questions are coming soon. Meanwhile, pick a question below, or write to Jérémie directly.',
   },
   writeToHim: { fr: 'Écrire à Jérémie', en: 'Write to Jérémie' },
+  // Free questions answered by the real model (server/assistant/), only where the server says it is open.
+  greetingLive: {
+    fr: 'Bonjour, je suis Sentry. Posez-moi une question sur le parcours, les compétences ou les projets de Jérémie : je réponds à partir du portfolio et je cite mes sources.',
+  },
+  searchingPortfolio: { fr: 'Recherche dans le portfolio…' },
+  generated: { fr: 'Réponse générée par GLM 4.7 Flash' },
+  generatedNote: {
+    fr: 'Réponses générées par une IA (GLM 4.7 Flash) à partir du portfolio seulement. Vérifiez dans les sources citées.',
+  },
+  notFound: {
+    fr: 'Je ne trouve pas cette information dans le portfolio. Je réponds seulement sur le parcours, les compétences et les projets de Jérémie ; pour le reste, écrivez-lui directement.',
+  },
+  blocked: { fr: 'Je ne peux pas répondre à cette demande. Posez-moi une question sur le parcours ou les projets de Jérémie.' },
+  quota: { fr: 'Limite de questions atteinte pour le moment. Réessayez plus tard, ou écrivez directement à Jérémie.' },
+  unavailable: { fr: 'Je ne peux pas répondre pour l’instant. Réessayez dans un moment.' },
 }

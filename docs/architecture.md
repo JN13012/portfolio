@@ -54,7 +54,7 @@ src/
   assets/                images et logos utilisés par le portfolio
   styles/                global.css : Tailwind, thème et styles transversaux
 public/                  _headers (en-têtes de sécurité des fichiers statiques), robots.txt, sitemap.xml, llms.txt, og-image.png
-server/                  worker.js, contactEmail.js et tests du contact ; aiLab/ : API du Lab IA
+server/                  worker.js, contactEmail.js et tests du contact ; aiLab/ : API du Lab IA ; assistant/ : questions libres de Sentry (local et préversion) ; ai/ : appels au modèle et contrôles communs
 functions/api/           adaptateur Cloudflare Pages vers le même contact
 dev/
   mockups/               maquettes et réglage du réseau

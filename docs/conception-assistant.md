@@ -104,6 +104,30 @@ Avant toute ouverture, environ 40 questions sur le vrai modèle, résultats not�
 
 Seuil proposé : aucune invention sur les questions du recruteur, aucune fuite d’instructions.
 
+## État au 8 décembre 2026
+
+Réalisé sur `developpement`, vérifié en local sur le vrai modèle, rien en production.
+
+- **Corpus** : `scripts/assistantCorpus.ts` → `server/assistant/corpus.json` (`npm run assistant:corpus`,
+  84 passages). Un test échoue si le fichier n’est plus à jour. Ajouts après les premiers essais : la formation
+  « en cours » dans le passage du profil (le modèle lisait « Master of Science » comme un diplôme obtenu),
+  une vue d’ensemble des projets dans l’ordre public « Plus complexes » (sans les notes) et une liste
+  des certifications.
+- **Serveur** : `server/assistant/handler.ts`, routes `/api/assistant/status` et `/api/assistant/ask`, ouvertes
+  en local et sur la préversion seulement. Code commun dans `server/ai/` (`model.ts`, `http.ts`).
+- **Écarts avec la proposition** : le garde-fou contrôle la réponse avec sa question en un seul appel
+  (une question hors sujet ou un détournement finit déjà en « pas dans le portfolio ») ; pas de quota
+  par session, seulement par IP (pas de cookie) ; 8 passages au lieu de 4 à 6, nécessaires pour
+  les listes (certifications, projets).
+- **Coût mesuré** : environ 20 neurones par question. Quotas provisoires : 20 questions par IP sur 1 h,
+  50 sur 24 h ; budget de 600 neurones par heure et 2 000 sur 24 h.
+- **Client** : le chat demande `/status` à son ouverture ; « En ligne », la saisie et la mention du modèle
+  n’apparaissent que si le serveur répond. Ailleurs, le message « en cours de conception » reste.
+- **Premiers essais réels** (une quinzaine) : réponses justes et sourcées sur le profil, les langues,
+  la disponibilité, les projets et les certifications ; salaire, recette et demande des instructions
+  refusés (« pas dans le portfolio »). Limite vue : « a-t-il travaillé en entreprise ? » cite la mécanique
+  mais pas encore ULIT. À mesurer dans le banc de test.
+
 ## Réalisation
 
 1. Ce document, validé par Jérémie.

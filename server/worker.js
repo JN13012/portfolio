@@ -1,6 +1,7 @@
 import { handleContactRequest, jsonResponse } from "./contactEmail.js";
 import { handleVisitsRequest } from "./visits";
 import { handleLabRequest } from "./aiLab/handler";
+import { handleAssistantRequest } from "./assistant/handler";
 
 export default {
   async fetch(request, env) {
@@ -8,6 +9,10 @@ export default {
 
     if (url.pathname.startsWith("/api/lab/")) {
       return handleLabRequest(request, env);
+    }
+
+    if (url.pathname.startsWith("/api/assistant/")) {
+      return handleAssistantRequest(request, env);
     }
 
     if (url.pathname === "/api/visits") {
