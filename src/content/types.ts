@@ -185,6 +185,8 @@ export type InProgress = {
   note: Localized
   /** Same list as Credential.points. */
   points?: Array<{ label?: Localized; text: Localized }>
+  /** Path visual; the first one is the card's thumbnail. */
+  images?: string[]
   stack: string[]
 }
 

@@ -1,5 +1,6 @@
 import type { Credential, InProgress } from './types'
 import thmJrPentesterImg from '../assets/THM/THM_Jr_Pentester.png'
+import thmWebAppPentestingImg from '../assets/THM/THM_Web_App_Pentesting.webp'
 import thmSecurityEngineerImg from '../assets/THM/THM_Security_Engineer.webp'
 import thmSocLevel1Img from '../assets/THM/THM_SOC_Level_1.webp'
 import thmAiSecurityImg from '../assets/THM/THM_AI_Security.webp'
@@ -577,6 +578,28 @@ export const credentials: Credential[] = [
 ]
 
 export const inProgress: InProgress[] = [
+  {
+    // Outline read on the path page (6 modules) on 2026-12-10; progress given by Jérémie (the page showed 14 %).
+    id: 'thm-web-app-pentesting',
+    title: 'Web Application Pentesting',
+    issuer: 'TryHackMe',
+    tracks: ['cyber'],
+    progress: 0.15,
+    measuredAt: '2026-12-10',
+    verifyUrl: 'https://tryhackme.com/path/outline/webapppentesting',
+    note: {
+      fr: 'Parcours avancé de pentest d’applications web, en 6 modules : authentification, injections, attaques côté serveur et côté client, HTTP request smuggling et failles des frameworks.',
+    },
+    points: [
+      { label: { fr: 'Authentification' }, text: { fr: 'énumération et force brute, sessions, JWT, OAuth, MFA' } },
+      { label: { fr: 'Injections' }, text: { fr: 'SQL avancée, SSTI, XXE, LDAP, NoSQL' } },
+      { label: { fr: 'Côté serveur' }, text: { fr: 'SSRF, inclusion de fichiers, désérialisation, race conditions, prototype pollution' } },
+      { label: { fr: 'Côté client' }, text: { fr: 'XSS, CSRF, attaques DOM, SOP et CORS' } },
+      { label: { fr: 'Protocole et frameworks' }, text: { fr: 'HTTP request smuggling, lecture du code d’un framework pour en exploiter les failles' } },
+    ],
+    images: [thmWebAppPentestingImg],
+    stack: ['Burp Suite', 'SQL Injection', 'XSS', 'SSRF', 'JWT', 'OAuth'],
+  },
 ]
 
 const byTitle = (title: string) => credentials.find(c => c.title === title)

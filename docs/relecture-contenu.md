@@ -1,6 +1,6 @@
 # Relecture du contenu V1 (FR)
 
-> Généré par `npm run review` le 2026-12-08 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
+> Généré par `npm run review` le 2026-12-10 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
 > Les chiffres viennent des dépôts et des certificats (voir les champs `source` dans le code).
 
 ## Introduction
@@ -791,7 +791,7 @@ De la préparation commando à l’engagement comme militaire du rang : rigueur,
   - Entreprises : transformation des métiers et des carrières
   - Éthique : enjeux, risques et IA responsable
 
-En cours : 
+En cours : Web Application Pentesting (15 % au 2026-12-10) — Parcours avancé de pentest d’applications web, en 6 modules : authentification, injections, attaques côté serveur et côté client, HTTP request smuggling et failles des frameworks.
 
 ## Contact
 

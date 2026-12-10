@@ -848,5 +848,15 @@
    "id": "coursera-introduction-to-ai"
   },
   "node": "certifications"
+ },
+ {
+  "id": "certifications-en-cours",
+  "title": "Certifications en cours",
+  "text": "- Web Application Pentesting : 15 % au 2026-12-10. Parcours avancé de pentest d’applications web, en 6 modules : authentification, injections, attaques côté serveur et côté client, HTTP request smuggling et failles des frameworks.",
+  "source": {
+   "kind": "section",
+   "node": "certifications"
+  },
+  "node": "certifications"
  }
 ]
