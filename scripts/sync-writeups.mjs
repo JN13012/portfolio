@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds src/content/writeups.json from the public repo JN13012/Cyber-Write-ups.
+// Builds src/content/writeups.json from the public repo JN13012/cyber-writeups.
 // Only the YAML front matter and the file name are read: the portfolio links to
 // the write-ups on GitHub and never copies their text.
 //
@@ -8,7 +8,7 @@
 import { writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 
-const REPO = 'JN13012/Cyber-Write-ups'
+const REPO = 'JN13012/cyber-writeups'
 const BRANCH = 'main'
 const OUT = fileURLToPath(new URL('../src/content/writeups.json', import.meta.url))
 

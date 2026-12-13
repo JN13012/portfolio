@@ -62,7 +62,7 @@
  {
   "id": "metier-ia",
   "title": "Métier : IA",
-  "text": "Des applications LLM de bout en bout (RAG, voix, orchestration), avec des garde-fous pensés dès la conception.\nPreuves : IBM AI Developer Professional · 4 applications LLM publiées · Atelier « Supercharging Your Pentesting With AI »",
+  "text": "Des applications LLM de bout en bout (RAG, agents, voix), mesurées sur des jeux de test et éprouvées contre la prompt injection.\nPreuves : CTF IA public en 6 niveaux sur un vrai modèle · 90 % de réponses sourcées justes (Compass) · IBM AI Developer Professional · Atelier « Supercharging Your Pentesting With AI »",
   "source": {
    "kind": "section",
    "node": "expertise"
@@ -122,7 +122,7 @@
  {
   "id": "competences-ia",
   "title": "Compétences ia",
-  "text": "- Applications LLM : LangChain, RAG, FAISS, Gemini, Vertex AI, IBM watsonx, Llama 3, Groq, Hugging Face Transformers, Gradio\n- Voix et langage : Whisper, IBM Watson STT / TTS, spaCy, NLP\n- Python et données : Python, Flask, PyTorch, Pandas, NumPy",
+  "text": "- Applications LLM : RAG, LangChain, FAISS, pgvector, LiteLLM, Ollama, Gemini, Vertex AI, Cloudflare Workers AI, IBM watsonx, Llama 3, Groq, Hugging Face Transformers, Gradio\n- Sécurité et évaluation de l’IA : Prompt injection, Red teaming de LLM, Garde-fous, Évaluation sur jeux de test gelés, Promptfoo, garak, PyRIT\n- Voix et langage : Whisper, IBM Watson STT / TTS, spaCy, NLP\n- Python et données : Python, Flask, PyTorch, Pandas, NumPy",
   "source": {
    "kind": "section",
    "node": "expertise"
@@ -182,7 +182,7 @@
  {
   "id": "projets-apercu",
   "title": "Projets les plus complexes et ambitieux",
-  "text": "Projets perso & pro, du plus complexe au plus simple :\n- BlockTrader (Paper trading) : Bot de trading crypto en paper trading : 42 stratégies évaluées avec un protocole anti-surapprentissage.\n- Argos (En développement) : Projet de plateforme de cybersécurité pilotée par IA pour les PME, du web à l’industrie.\n- Code Executor (Terminé) : Éditeur Apex dans Salesforce : chaînage de scripts, planification, logs. En production.\n- ZeroDay (En développement) : Jeu mobile de stratégie : incarner un malware qui se propage, face aux défenses du monde.\n- CTF IA (En développement) : Un exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.\n- Argos Security Arena (En pause) : Plateforme de benchmark et d’entraînement en cybersécurité, pour les humains comme pour les agents IA.\n- Compass (Terminé) : Un assistant IA qui mène une mission de conseil, du premier entretien au livrable.\n- Write-ups de pentest (En continu) : 25 rapports de pentest publiés : web, Active Directory, Linux, Windows.",
+  "text": "Projets perso & pro, du plus complexe au plus simple :\n- BlockTrader (Paper trading) : Bot de trading crypto en paper trading : 42 stratégies évaluées avec un protocole anti-surapprentissage.\n- Argos (En développement) : Projet de plateforme de cybersécurité pilotée par IA pour les PME, du web à l’industrie.\n- Code Executor (Terminé) : Éditeur Apex dans Salesforce : chaînage de scripts, planification, logs. En production.\n- ZeroDay (En développement) : Jeu mobile de stratégie : incarner un malware qui se propage, face aux défenses du monde.\n- Argos Security Arena (En pause) : Plateforme de benchmark et d’entraînement en cybersécurité, pour les humains comme pour les agents IA.\n- CTF IA (Terminé) : Un exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.\n- Compass (Terminé) : Un assistant IA qui mène une mission de conseil, du premier entretien au livrable.\n- Write-ups de pentest (En continu) : 25 rapports de pentest publiés : web, Active Directory, Linux, Windows.",
   "source": {
    "kind": "section",
    "node": "projects"
@@ -310,6 +310,16 @@
   "node": "projects"
  },
  {
+  "id": "projet-ai-pentest-harness",
+  "title": "Projet AI Pentest Harness",
+  "text": "En développement · MVP · 2026-11 → en cours\nDes agents IA de pentest web, dont le périmètre et les preuves sont contrôlés par le code.\nUn cadre pour mener un pentest autorisé avec des agents IA spécialisés : reconnaissance, injections, XSS, SSRF, authentification, puis revue finale. Le périmètre est confirmé par un humain, chaque appel d’outil est enregistré et une vulnérabilité n’est retenue qu’avec une preuve reproductible.\nDes preuves, pas des affirmations.\n- Périmètre : Cibles, comptes de test et exclusions confirmés avant tout test, vérifiés à chaque appel d’outil.\n- Traces : Chaque appel d’outil est enregistré dans une chaîne de hachage vérifiée par des scripts locaux.\n- Couverture : Ce qui a été testé, écarté, bloqué ou jamais examiné reste distinct : un rapport vide n’est pas un feu vert.\nOù en est le projet. Prototype avancé, à utiliser sous supervision. Les contrôles sont testés, mais le taux de détection n’est pas encore mesuré : un banc de cibles annotées est la prochaine étape.\nChiffres : 34 méthodes de test · 9 domaines couverts · 34 tests automatisés\nTechnologies : Claude Code, MCP, Node.js, JavaScript",
+  "source": {
+   "kind": "project",
+   "slug": "ai-pentest-harness"
+  },
+  "node": "projects"
+ },
+ {
   "id": "projet-chronox",
   "title": "Projet Chronox",
   "text": "En développement · MVP · 2026-10 → en cours\nUn widget Windows natif pour connaître mon temps de travail, sans cloud.\nCurieux de connaître ma moyenne d’heures travaillées, j’ai créé Chronox : un widget Windows qui compte le temps de ma session active, avec des bilans par jour, semaine, mois et année.\nComment ça marche. Écrit en C++, il enregistre le temps chaque minute. Performances mesurées sur un échantillon de 8 heures : environ 8 Mo de mémoire et 0,15 % d’un cœur.\nVision. Il pourrait ensuite reconnaître l’application au premier plan, rattacher le temps à des projets et préparer un compte rendu quotidien, relié à GitHub, l’agenda ou d’autres applications.\nTechnologies : C++, SQLite, GitHub Actions",
@@ -412,7 +422,7 @@
  {
   "id": "projet-lab-ia",
   "title": "Projet CTF IA",
-  "text": "En développement · MVP · 2026-10 → en cours\nUn exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.\nUn exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser.\nSécurité. Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.\nChiffres : 6 niveaux · 57 tests du serveur\nTechnologies : React, TypeScript, Cloudflare Workers, Workers AI, D1",
+  "text": "Terminé · 2026-10 → 2026-12\nUn exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.\nUn exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. En 6 niveaux, le visiteur lui fait révéler un flag fictif, contourne des filtres puis un classifieur IA, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, et détourne ses outils pour obtenir un accès qu’il doit refuser.\nSécurité. Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.\nChiffres : 6 niveaux · 57 tests du serveur\nTechnologies : React, TypeScript, Cloudflare Workers, Workers AI, D1",
   "source": {
    "kind": "project",
    "slug": "lab-ia"
@@ -542,7 +552,7 @@
  {
   "id": "labs",
   "title": "Labs et CTF du portfolio",
-  "text": "CTF Cyber : Un CTF jouable dans le navigateur, en 9 niveaux, et mes write-ups de pentest.\n- Reconnaissance : Linux, réseau, scan et énumération\n- Exploitation : Web et injection SQL, hashs et SSH, élévation de privilèges\n- Défense : SIEM, forensique, durcissement WAF, firewall et IDS\n- Cyber : 9 niveaux\n- IA : 6 niveaux\n- Blockchain : 3 niveaux\n25 write-ups de pentest publiés sur JN13012/Cyber-Write-ups.",
+  "text": "CTF Cyber : Un CTF jouable dans le navigateur, en 9 niveaux, et mes write-ups de pentest.\n- Reconnaissance : Linux, réseau, scan et énumération\n- Exploitation : Web et injection SQL, hashs et SSH, élévation de privilèges\n- Défense : SIEM, forensique, durcissement WAF, firewall et IDS\n- Cyber : 9 niveaux\n- IA : 6 niveaux\n- Blockchain : 3 niveaux\n25 write-ups de pentest publiés sur JN13012/cyber-writeups.",
   "source": {
    "kind": "section",
    "node": "lab"

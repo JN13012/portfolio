@@ -1,4 +1,5 @@
 import type { Project } from '../types'
+import { aiPentestHarness } from './ai-pentest-harness'
 import { archive } from './archive'
 import { argos } from './argos'
 import { auditWeb } from './audit-web'
@@ -32,7 +33,7 @@ export const dossiers: Project[] = [argos, pentest, zeroday]
 
 // « Autres réalisations ». Teams counted with git shortlog (JN13 = Jérémie) on 2026-10-17; for course projects
 // re-uploaded in one commit, sizes given by Jérémie on 2026-10-26 (Vaultborn 3, Smart Fridge 3, POPEYE and My_Marvin solo).
-export const cards: Project[] = [compass, fraudsignal, chronox, mariaAgent, generateurOtpRcs, hackathonCitiz, chatflow, timeManager, salesforceExecutor, kubernetes, bookworm, baseDeConnaissance, labIa, ctfBlockchain, ctfDuSite, argosSecurityArena, smartFridge]
+export const cards: Project[] = [compass, fraudsignal, aiPentestHarness, chronox, mariaAgent, generateurOtpRcs, hackathonCitiz, chatflow, timeManager, salesforceExecutor, kubernetes, bookworm, baseDeConnaissance, labIa, ctfBlockchain, ctfDuSite, argosSecurityArena, smartFridge]
 
 export const projects: Project[] = [blocktrader, ...dossiers, auditWeb, ...ibmApps, ...cards, ...archive]
 

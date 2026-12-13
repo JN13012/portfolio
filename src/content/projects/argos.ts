@@ -63,7 +63,7 @@ export const argos: Project = {
     { src: argosParcoursImg },
   ],
   stack: ['Python', 'FastAPI', 'Pydantic', 'React', 'SQLite', 'pytest'],
-  links: { github: 'https://github.com/JN13012/Argos' },
+  links: { github: 'https://github.com/JN13012/argos' },
   facts: [
     { value: '6', label: { fr: 'domaines de sécurité prévus', en: 'planned security domains' }, source: 'Obsidian Work/Argos/Vision Version.md (V1–V6)' },
   ],

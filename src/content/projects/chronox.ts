@@ -1,7 +1,7 @@
 import type { Project } from '../types'
-import chronoxImg from '../../assets/Projets/Chronox.webp'
 import chronoxDashboardImg from '../../assets/Projets/Chronox_dashboard.png'
 import chronoxWidgetImg from '../../assets/Projets/Chronox_widget.png'
+import chronoxTargetImg from '../../assets/Projets/Chronox_cible.webp'
 
 export const chronox: Project = {
   slug: 'chronox',
@@ -31,10 +31,11 @@ export const chronox: Project = {
       body: { fr: 'Il pourrait ensuite reconnaître l’application au premier plan, rattacher le temps à des projets et préparer un compte rendu quotidien, relié à GitHub, l’agenda ou d’autres applications.' },
     },
   ],
+  // Real capture first: it is the card's background (decision 2026-12-13).
   images: [
-    { src: chronoxImg, note: { fr: 'Référence artistique de l’interface visée.' } },
-    { src: chronoxDashboardImg, note: { fr: 'Capture réelle du tableau de bord : bilans du jour, de la semaine, du mois et de l’année.' } },
+    { src: chronoxDashboardImg, note: { fr: 'Capture réelle du tableau de bord : journée, semaine, mois, année et dernières sessions.' } },
     { src: chronoxWidgetImg, note: { fr: 'Capture réelle du widget.' } },
+    { src: chronoxTargetImg, note: { fr: 'Maquette de l’interface visée, générée par IA, avec des données fictives : pas encore développée.' } },
   ],
   stack: ['C++', 'SQLite', 'GitHub Actions'],
   links: { github: 'https://github.com/JN13012/chronox' },

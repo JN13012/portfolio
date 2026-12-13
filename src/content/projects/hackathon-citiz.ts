@@ -32,7 +32,7 @@ export const hackathonCitiz: Project = {
     { src: hackathonCitizImg },
   ],
   stack: ['Python', 'Pandas', 'GeoPandas', 'OSMnx', 'NetworkX', 'SciPy', 'Parquet', 'Leaflet', 'Docker'],
-  links: { privateRepo: true },
+  links: { github: 'https://github.com/JN13012/hackathon-citiz' },
   facts: [
     { value: '2e', label: { fr: 'place', en: 'place' }, source: 'Jérémie, 2026-10-24 (proof on request)' },
     { value: '1', label: { fr: 'semaine', en: 'week' }, source: 'T-HAK-700 README: hackathon 19–21/10/2026, defence 23/10' },

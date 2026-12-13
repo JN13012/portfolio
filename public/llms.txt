@@ -2,12 +2,12 @@
 
 > Développeur IA et pentester junior, en Master of Science Architecte des systèmes d’information à Epitech Marseille. Disponible immédiatement en alternance (4 jours en entreprise, 1 jour à l’école), stage possible. Marseille, mobile dans toute la France.
 
-Ce site est un portfolio en une seule page, en français. L’assistant Sentry y lit des présentations vocales préenregistrées et le réseau animé de l’accueil est une illustration. Seul le Lab IA appelle de vrais modèles (GLM 4.7 Flash comme cible volontairement vulnérable d’un exercice de red teaming, avec un flag fictif puis un CV fictif ; Gemma 4 comme classifieur du niveau 3).
+Ce site est un portfolio en une seule page, en français. L’assistant Sentry y lit des présentations vocales préenregistrées et répond aux questions libres avec un vrai modèle (GLM 4.7 Flash), uniquement à partir du contenu publié du portfolio. Le réseau animé de l’accueil est une illustration. Le CTF IA, en 6 niveaux, fait de GLM 4.7 Flash la cible volontairement vulnérable d’un exercice de red teaming (flag fictif, filtres, classifieur Gemma 4, CV piégé, recherche empoisonnée, détournement d’outils).
 
 ## Liens
 
 - [Portfolio](https://www.jeremie-nagi.workers.dev/): profil, projets, labs, expertise, certifications, parcours et contact
 - [GitHub](https://github.com/JN13012): dépôts de code
-- [Write-ups de cybersécurité](https://github.com/JN13012/Cyber-Write-ups): comptes rendus de pentest
+- [Write-ups de cybersécurité](https://github.com/JN13012/cyber-writeups): comptes rendus de pentest
 - [LinkedIn](https://www.linkedin.com/in/jn13012)
 - [TryHackMe](https://tryhackme.com/p/JN13)

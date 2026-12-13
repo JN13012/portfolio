@@ -30,7 +30,7 @@ export const bookworm: Project = {
     },
   ],
   stack: ['Python', 'spaCy', 'scikit-learn', 'NLP'],
-  links: { github: 'https://github.com/JN13012/Alice_In_Wonderland' },
+  links: { github: 'https://github.com/JN13012/alice-in-wonderland' },
   facts: [],
   scale: { months: 1 },
 }

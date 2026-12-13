@@ -120,7 +120,7 @@ describe('content', () => {
 
   it('indexes the 25 write-ups from the public repo', () => {
     expect(writeups.writeups).toHaveLength(25)
-    for (const w of writeups.writeups) expect(w.url).toMatch(/^https:\/\/github\.com\/JN13012\/Cyber-Write-ups\//)
+    for (const w of writeups.writeups) expect(w.url).toMatch(/^https:\/\/github\.com\/JN13012\/cyber-writeups\//)
   })
 })
 

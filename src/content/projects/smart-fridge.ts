@@ -36,7 +36,7 @@ export const smartFridge: Project = {
     { src: smartfridgeImg },
   ],
   stack: ['Gestion de projet'],
-  links: { github: 'https://github.com/JN13012/Smart-Fridge' },
+  links: { github: 'https://github.com/JN13012/smart-fridge' },
   facts: [],
   scale: { months: 1 },
 }

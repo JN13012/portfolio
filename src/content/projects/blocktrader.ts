@@ -45,7 +45,8 @@ export const blocktrader: Project = {
     { src: blockTraderTendanceImg },
   ],
   stack: ['Python', 'NumPy', 'Numba', 'Pandas', 'VectorBT', 'web3.py', 'GitHub Actions', 'Google Cloud Scheduler', 'React', 'TypeScript'],
-  links: { privateRepo: true },
+  // Public showcase repo (README, screenshots); the code itself stays private (2026-12-13).
+  links: { repos: [{ label: 'VOIR_LA_VITRINE_SUR_GITHUB', url: 'https://github.com/JN13012/block-trader-showcase' }] },
   facts: [
     { value: '≈ 4 000', label: { fr: 'stratégies testées' }, source: 'strategy registry: 3,973 backtested configurations (~1,500 distinct variants), 2026-10-26' },
     { value: '42', label: { fr: 'stratégies sélectionnées' }, source: 'Block-Trader docs/STRATEGIES.md: « Les 42 stratégies, rangées en 7 groupes » (read 2026-11-06)' },

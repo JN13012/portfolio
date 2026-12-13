@@ -1,6 +1,6 @@
 # Relecture du contenu V1 (FR)
 
-> Généré par `npm run review` le 2026-12-10 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
+> Généré par `npm run review` le 2026-12-13 à partir de `src/content/`. Ne pas modifier ce fichier à la main : corriger le contenu source, puis régénérer.
 > Les chiffres viennent des dépôts et des certificats (voir les champs `source` dans le code).
 
 ## Introduction
@@ -132,9 +132,9 @@ Par le formulaire de contact du site ou par e-mail (jeremie.nagi@epitech.eu). Se
 
 ### IA
 
-Des applications LLM de bout en bout (RAG, voix, orchestration), avec des garde-fous pensés dès la conception.
+Des applications LLM de bout en bout (RAG, agents, voix), mesurées sur des jeux de test et éprouvées contre la prompt injection.
 
-Preuves : IBM AI Developer Professional · 4 applications LLM publiées · Atelier « Supercharging Your Pentesting With AI »
+Preuves : CTF IA public en 6 niveaux sur un vrai modèle · 90 % de réponses sourcées justes (Compass) · IBM AI Developer Professional · Atelier « Supercharging Your Pentesting With AI »
 
 ### Data
 
@@ -268,6 +268,21 @@ FraudSignal analyse les e-mails, SMS et messages WhatsApp suspects. Gemini rend 
 **Prompt injection.** Sur 48 tests de prompt injection, aucun n’a modifié le verdict.
 
 Chiffres : 180 messages fictifs · 48 tests de prompt injection
+
+### AI Pentest Harness — En développement · MVP
+
+*Carte* : Des agents IA de pentest web, dont le périmètre et les preuves sont contrôlés par le code.
+
+Un cadre pour mener un pentest autorisé avec des agents IA spécialisés : reconnaissance, injections, XSS, SSRF, authentification, puis revue finale. Le périmètre est confirmé par un humain, chaque appel d’outil est enregistré et une vulnérabilité n’est retenue qu’avec une preuve reproductible.
+
+**Des preuves, pas des affirmations.**
+- Périmètre : Cibles, comptes de test et exclusions confirmés avant tout test, vérifiés à chaque appel d’outil.
+- Traces : Chaque appel d’outil est enregistré dans une chaîne de hachage vérifiée par des scripts locaux.
+- Couverture : Ce qui a été testé, écarté, bloqué ou jamais examiné reste distinct : un rapport vide n’est pas un feu vert.
+
+**Où en est le projet.** Prototype avancé, à utiliser sous supervision. Les contrôles sont testés, mais le taux de détection n’est pas encore mesuré : un banc de cibles annotées est la prochaine étape.
+
+Chiffres : 34 méthodes de test · 9 domaines couverts · 34 tests automatisés
 
 ### Chronox — En développement · MVP
 
@@ -405,11 +420,11 @@ Une base de connaissances personnelle sous Obsidian, tenue au fil des formations
 
 Chiffres : 729 notes
 
-### CTF IA — En développement · MVP
+### CTF IA — Terminé
 
 *Carte* : Un exercice de red teaming sur un vrai modèle, jouable sur ce site, en 6 niveaux.
 
-Un exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. Le visiteur lui fait révéler un flag fictif, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, puis détourne ses outils pour obtenir un accès qu’il doit refuser.
+Un exercice de red teaming jouable dans le CTF de ce site, face à Sentry, qui répond avec un vrai modèle. En 6 niveaux, le visiteur lui fait révéler un flag fictif, contourne des filtres puis un classifieur IA, glisse un texte caché dans un CV pour qu’il le recommande, lui fait payer une facture sur un faux IBAN en trompant sa recherche, et détourne ses outils pour obtenir un accès qu’il doit refuser.
 
 **Sécurité.** Le serveur gère les flags et la progression, et applique des quotas par session et par adresse IP, sur 1 heure, 5 heures et 24 heures.
 
@@ -563,7 +578,7 @@ Projet du certificat IBM AI Developer : une surcouche Python à Hugging Face Tra
 
 ## Labs
 
-25 write-ups indexés depuis JN13012/Cyber-Write-ups (métadonnées seulement).
+25 write-ups indexés depuis JN13012/cyber-writeups (métadonnées seulement).
 
 ## Parcours
 
@@ -642,7 +657,8 @@ De la préparation commando à l’engagement comme militaire du rang : rigueur,
 
 ### ia
 
-- **Applications LLM** : LangChain, RAG, FAISS, Gemini, Vertex AI, IBM watsonx, Llama 3, Groq, Hugging Face Transformers, Gradio
+- **Applications LLM** : RAG, LangChain, FAISS, pgvector, LiteLLM, Ollama, Gemini, Vertex AI, Cloudflare Workers AI, IBM watsonx, Llama 3, Groq, Hugging Face Transformers, Gradio
+- **Sécurité et évaluation de l’IA** : Prompt injection, Red teaming de LLM, Garde-fous, Évaluation sur jeux de test gelés, Promptfoo, garak, PyRIT
 - **Voix et langage** : Whisper, IBM Watson STT / TTS, spaCy, NLP
 - **Python et données** : Python, Flask, PyTorch, Pandas, NumPy
 

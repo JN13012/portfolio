@@ -7,7 +7,13 @@ export const skills: Record<Track, SkillGroup[]> = {
   ia: [
     {
       title: { fr: 'Applications LLM', en: 'LLM applications' },
-      items: ['LangChain', 'RAG', 'FAISS', 'Gemini', 'Vertex AI', 'IBM watsonx', 'Llama 3', 'Groq', 'Hugging Face Transformers', 'Gradio'],
+      items: ['RAG', 'LangChain', 'FAISS', 'pgvector', 'LiteLLM', 'Ollama', 'Gemini', 'Vertex AI', 'Cloudflare Workers AI', 'IBM watsonx', 'Llama 3', 'Groq', 'Hugging Face Transformers', 'Gradio'],
+    },
+    {
+      // CTF IA (6 levels on a real model), FraudSignal (48 injection tests), Compass (frozen test set),
+      // and the Jr Penetration Tester « LLM Pentesting » room for Promptfoo, garak and PyRIT.
+      title: { fr: 'Sécurité et évaluation de l’IA' },
+      items: ['Prompt injection', 'Red teaming de LLM', 'Garde-fous', 'Évaluation sur jeux de test gelés', 'Promptfoo', 'garak', 'PyRIT'],
     },
     {
       title: { fr: 'Voix et langage', en: 'Speech and language' },

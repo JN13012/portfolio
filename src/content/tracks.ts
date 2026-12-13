@@ -18,15 +18,15 @@ export const tracks: TrackContent[] = [
     id: 'ia',
     label: { fr: 'IA', en: 'AI' },
     positioning: {
-      fr: 'Des applications LLM de bout en bout (RAG, voix, orchestration), avec des garde-fous pensés dès la conception.',
-      en: 'End-to-end LLM applications (RAG, speech, orchestration), with guard rails designed in from the start.',
+      fr: 'Des applications LLM de bout en bout (RAG, agents, voix), mesurées sur des jeux de test et éprouvées contre la prompt injection.',
     },
     proofs: [
+      { fr: 'CTF IA public en 6 niveaux sur un vrai modèle' },
+      { fr: '90 % de réponses sourcées justes (Compass)' },
       { fr: 'IBM AI Developer Professional', en: 'IBM AI Developer Professional' },
-      { fr: '4 applications LLM publiées', en: '4 published LLM applications' },
       { fr: 'Atelier « Supercharging Your Pentesting With AI »', en: '“Supercharging Your Pentesting With AI” workshop' },
     ],
-    featured: ['rag-pdf-chatbot', 'argos'],
+    featured: ['compass', 'lab-ia'],
   },
   {
     id: 'data',

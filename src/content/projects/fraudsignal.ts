@@ -34,7 +34,7 @@ export const fraudsignal: Project = {
     { src: fraudSignalImg },
   ],
   stack: ['Python', 'Gemini', 'Vertex AI', 'FastAPI', 'Cloud Run', 'Docker', 'scikit-learn'],
-  links: { github: 'https://github.com/JN13012/FraudSignal' },
+  links: { github: 'https://github.com/JN13012/fraud-signal' },
   facts: [
     { value: '180', label: { fr: 'messages fictifs' }, source: 'FraudSignal: data/messages.json, README « Evaluation »' },
     { value: '48', label: { fr: 'tests de prompt injection' }, source: 'FraudSignal: data/injections.json, README « Prompt injection »' },

@@ -52,16 +52,20 @@ export const expertise: ExpertiseDomain[] = [
     category: { fr: 'Intelligence artificielle', en: 'Artificial intelligence' },
     label: { fr: 'IA appliquée', en: 'Applied AI' },
     positioning: {
-      fr: 'Des applications LLM de bout en bout (RAG, voix, orchestration), avec des garde-fous pensés dès la conception.',
-      en: 'End-to-end LLM applications (RAG, speech, orchestration), with guard rails designed in from the start.',
+      fr: 'Des applications LLM de bout en bout (RAG, agents, voix), mesurées sur des jeux de test et éprouvées contre la prompt injection.',
     },
+    // Updated 2026-12-13: Compass, FraudSignal and the AI CTF are stronger proofs than the guided IBM projects.
     proofs: [
+      { fr: 'CTF IA public en 6 niveaux sur un vrai modèle' },
+      { fr: '90 % de réponses sourcées justes (Compass)' },
       { fr: 'IBM AI Developer Professional', en: 'IBM AI Developer Professional' },
-      { fr: '4 applications LLM publiées', en: '4 published LLM applications' },
     ],
     tools: [
       used('LangChain', ['rag-pdf-chatbot']),
       used('FAISS', ['rag-pdf-chatbot']),
+      used('pgvector', ['compass']),
+      used('LiteLLM', ['compass']),
+      used('Ollama', ['compass']),
       used('Hugging Face Transformers', ['rag-pdf-chatbot', 'meeting-companion', 'llm-context-wrapper']),
       used('PyTorch', ['llm-context-wrapper']),
       used('spaCy', ['bookworm']),

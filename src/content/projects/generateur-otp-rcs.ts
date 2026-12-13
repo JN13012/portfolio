@@ -48,7 +48,7 @@ export const generateurOtpRcs: Project = {
     { src: oTPRCSImg },
   ],
   stack: ['NestJS', 'TypeScript', 'MongoDB', 'Docker Compose', 'Swagger'],
-  links: { github: 'https://github.com/JN13012/Generateur_Code_OTP' },
+  links: { github: 'https://github.com/JN13012/otp-generator' },
   facts: [
     { value: '4e', label: { fr: 'place', en: 'place' }, source: 'Jérémie, 2026-10-28 (ranking correction)' },
     { value: '4 jours', label: { fr: 'de hackathon', en: 'hackathon days' }, source: 'git log: 2026-06-03 → 2026-06-06' },

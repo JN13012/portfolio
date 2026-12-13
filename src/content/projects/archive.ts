@@ -92,7 +92,7 @@ export const archive: Project[] = [
       { src: popeyeImg },
     ],
     stack: ['Docker', 'Docker Compose', 'Redis', 'PostgreSQL'],
-    links: { github: 'https://github.com/JN13012/POPEYE' },
+    links: { github: 'https://github.com/JN13012/popeye' },
     scale: { months: 1 },
   }),
   archived({
@@ -121,7 +121,7 @@ export const archive: Project[] = [
       { src: myMarvinImg },
     ],
     stack: ['Jenkins', 'Groovy', 'Docker'],
-    links: { github: 'https://github.com/JN13012/My_Marvin' },
+    links: { github: 'https://github.com/JN13012/my-marvin' },
     scale: { months: 1 },
   }),
   archived({
@@ -156,7 +156,7 @@ export const archive: Project[] = [
       { src: vaultbornImg },
     ],
     stack: ['Java', 'LibGDX'],
-    links: { github: 'https://github.com/JN13012/Vaultborn' },
+    links: { github: 'https://github.com/JN13012/vaultborn' },
     scale: { months: 1 },
   }),
   archived({
@@ -188,7 +188,7 @@ export const archive: Project[] = [
       { src: cyberpong11Img },
     ],
     stack: ['Python', 'Pygame'],
-    links: { github: 'https://github.com/JN13012/CyberPong' },
+    links: { github: 'https://github.com/JN13012/cyber-pong' },
     scale: { months: 1 },
   }),
   archived({
@@ -219,7 +219,7 @@ export const archive: Project[] = [
       { src: convertisseur2Img },
     ],
     stack: ['Python', 'Tkinter'],
-    links: { github: 'https://github.com/JN13012/Unit_converter' },
+    links: { github: 'https://github.com/JN13012/unit-converter' },
     scale: { months: 1 },
   }),
   archived({
@@ -240,7 +240,7 @@ export const archive: Project[] = [
       { src: vocalAssistantAIImg },
     ],
     stack: ['Python', 'Flask', 'Groq', 'IBM Watson'],
-    links: { github: 'https://github.com/JN13012/AI-Voice-Assistant' },
+    links: { github: 'https://github.com/JN13012/ai-voice-assistant' },
     scale: { months: 1 },
   }),
   archived({
@@ -273,7 +273,7 @@ export const archive: Project[] = [
       { src: lLMContextWrapperImg },
     ],
     stack: ['Python', 'Transformers', 'PyTorch'],
-    links: { github: 'https://github.com/JN13012/LLM-Context-Wrapper' },
+    links: { github: 'https://github.com/JN13012/llm-context-wrapper' },
     scale: { months: 1 },
   }),
 ]

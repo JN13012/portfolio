@@ -9,7 +9,7 @@ export const salesforceExecutor: Project = {
   inProduction: { fr: 'En production chez ULIT', en: 'In production at ULIT' },
   tracks: ['dev'],
   title: 'Code Executor',
-  // Code read in JN13012/Code-Executor---Salesforce (Jan–Feb 2026); work went on in the company's repo (no access).
+  // Code read in JN13012/salesforce-code-executor (Jan–Feb 2026); work went on in the company's repo (no access).
   // Script chaining, users (QA and dev teams, ~20 people) and the end of the contract in June: Jérémie, 2026-10-26;
   // chaining also in his T-PRO-600 report (Epitech, June 2026).
   period: { start: '2026-01', end: '2026-06' },
@@ -30,7 +30,7 @@ export const salesforceExecutor: Project = {
       body: { fr: 'Erreurs localisées à la ligne, chaînage qui s’arrête au premier échec, planification, journaux téléchargeables, historique des versions, et droits Salesforce vérifiés avant chaque lecture ou écriture.' },
     },
   ],
-  // GitHub languages of JN13012/Code-Executor---Salesforce (2026-10-24): JavaScript, Apex, HTML, CSS; LWC components.
+  // GitHub languages of JN13012/salesforce-code-executor (2026-10-24): JavaScript, Apex, HTML, CSS; LWC components.
   images: [
     { src: ulitLogoImg, emblemHeight: '40%' },
     { src: salesforceDevImg },

@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-10-26",
   "lastUpdate": "2026-10",
-  "repo": "JN13012/Cyber-Write-ups",
+  "repo": "JN13012/cyber-writeups",
   "writeups": [
     {
       "slug": "epitech-01-h4ck3rz",
@@ -31,7 +31,7 @@
         "strings"
       ],
       "lastVerified": null,
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/01%20-%20H4ck3rz%20-%20Fuzz%20-%20Web%20RCE%20&%20SUID%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/01%20-%20H4ck3rz%20-%20Fuzz%20-%20Web%20RCE%20&%20SUID%20Privilege%20Escalation.md"
     },
     {
       "slug": "epitech-02-toss-a-coin",
@@ -64,7 +64,7 @@
         "perl"
       ],
       "lastVerified": null,
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/02%20-%20Toss%20a%20Coin%20-%20Fuzz%20-%20Web%20Enumeration%20&%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/02%20-%20Toss%20a%20Coin%20-%20Fuzz%20-%20Web%20Enumeration%20&%20Privilege%20Escalation.md"
     },
     {
       "slug": "epitech-03-silence",
@@ -101,7 +101,7 @@
         "testparm"
       ],
       "lastVerified": null,
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/03%20-%20Silence%20-%20Fuzz%20-%20GPG%20Credential%20Recovery%20&%20Cron%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/03%20-%20Silence%20-%20Fuzz%20-%20GPG%20Credential%20Recovery%20&%20Cron%20Privilege%20Escalation.md"
     },
     {
       "slug": "epitech-04-batman-s-secret",
@@ -128,7 +128,7 @@
         "python3"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/04%20-%20Batman's%20Secret%20-%20Command%20Injection%20&%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/04%20-%20Batman's%20Secret%20-%20Command%20Injection%20&%20Privilege%20Escalation.md"
     },
     {
       "slug": "epitech-05-yer-a-wizard",
@@ -152,7 +152,7 @@
         "ssh"
       ],
       "lastVerified": null,
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/05%20-%20Yer%20a%20Wizard%20-%20Command%20Injection%20-%20FTP%20Enumeration%20&%20SSH%20Access.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/05%20-%20Yer%20a%20Wizard%20-%20Command%20Injection%20-%20FTP%20Enumeration%20&%20SSH%20Access.md"
     },
     {
       "slug": "epitech-06-fun-with-functional",
@@ -179,7 +179,7 @@
         "flask"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/06%20-%20Fun%20With%20Functional%20-%20Command%20Injection%20-%20Haskell%20RCE%20&%20Flask%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/06%20-%20Fun%20With%20Functional%20-%20Command%20Injection%20-%20Haskell%20RCE%20&%20Flask%20Privilege%20Escalation.md"
     },
     {
       "slug": "epitech-07-meffert",
@@ -213,7 +213,7 @@
         "find"
       ],
       "lastVerified": null,
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/07%20-%20Meffert%20-%20Cracking%20-%20Command%20Injection%20&%20SUID%20File%20Read.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/07%20-%20Meffert%20-%20Cracking%20-%20Command%20Injection%20&%20SUID%20File%20Read.md"
     },
     {
       "slug": "epitech-08-daemon-slayer",
@@ -246,7 +246,7 @@
         "base64"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/08%20-%20Daemon%20Slayer%20-%20Command%20Injection%20-%20Web%20Exploitation%20&%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/08%20-%20Daemon%20Slayer%20-%20Command%20Injection%20-%20Web%20Exploitation%20&%20Privilege%20Escalation.md"
     },
     {
       "slug": "epitech-09-musa-troglodytarum",
@@ -282,7 +282,7 @@
         "vi"
       ],
       "lastVerified": null,
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/09%20-%20Musa%20Troglodytarum%20-%20Cracking%20-%20Sudo%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/09%20-%20Musa%20Troglodytarum%20-%20Cracking%20-%20Sudo%20Privilege%20Escalation.md"
     },
     {
       "slug": "epitech-10-jormungandr",
@@ -313,7 +313,7 @@
         "uncompyle6"
       ],
       "lastVerified": null,
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/Exegol/10%20-%20Jormungandr%20-%20Reverse%20Engineering.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/Exegol/10%20-%20Jormungandr%20-%20Reverse%20Engineering.md"
     },
     {
       "slug": "tryhackme-01-recruit",
@@ -338,7 +338,7 @@
         "hydra"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/01%20-%20Recruit%20-%20Web%20Exploitation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/01%20-%20Recruit%20-%20Web%20Exploitation.md"
     },
     {
       "slug": "tryhackme-02-support",
@@ -365,7 +365,7 @@
         "hydra"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/02%20-%20Support%20-%20Web%20Exploitation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/02%20-%20Support%20-%20Web%20Exploitation.md"
     },
     {
       "slug": "tryhackme-03-checkmate",
@@ -395,7 +395,7 @@
         "crunch"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/03%20-%20Checkmate%20-%20Password%20Attacks.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/03%20-%20Checkmate%20-%20Password%20Attacks.md"
     },
     {
       "slug": "tryhackme-04-metasploit",
@@ -420,7 +420,7 @@
         "meterpreter"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/04%20-%20Metasploit%20-%20Payload%20&%20Post-Exploitation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/04%20-%20Metasploit%20-%20Payload%20&%20Post-Exploitation.md"
     },
     {
       "slug": "tryhackme-05-jump",
@@ -450,7 +450,7 @@
         "less"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/05%20-%20Jump%20-%20Linux%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/05%20-%20Jump%20-%20Linux%20Privilege%20Escalation.md"
     },
     {
       "slug": "tryhackme-06-jump",
@@ -478,7 +478,7 @@
         "netcat"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/06%20-%20Jump%20-%20Windows%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/06%20-%20Jump%20-%20Windows%20Privilege%20Escalation.md"
     },
     {
       "slug": "tryhackme-07-proxy",
@@ -512,7 +512,7 @@
         "impacket-psexec"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/07%20-%20Proxy%20-%20Active%20Directory.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/07%20-%20Proxy%20-%20Active%20Directory.md"
     },
     {
       "slug": "tryhackme-08-forward",
@@ -552,7 +552,7 @@
         "impacket-smbexec"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/08%20-%20Forward%20-%20Active%20Directory.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/08%20-%20Forward%20-%20Active%20Directory.md"
     },
     {
       "slug": "tryhackme-09-domino",
@@ -584,7 +584,7 @@
         "python3"
       ],
       "lastVerified": "2026-09-28",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/09%20-%20Domino%20-%20Web%20&%20Linux.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/09%20-%20Domino%20-%20Web%20&%20Linux.md"
     },
     {
       "slug": "tryhackme-10-silent-monitor",
@@ -618,7 +618,7 @@
         "keepassxc-cli"
       ],
       "lastVerified": "2026-09-29",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/10%20-%20Silent%20Monitor%20-%20Web%20Exploitation%20&%20Command%20Injection.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/10%20-%20Silent%20Monitor%20-%20Web%20Exploitation%20&%20Command%20Injection.md"
     },
     {
       "slug": "tryhackme-11-dead-drop",
@@ -658,7 +658,7 @@
         "bloodhound"
       ],
       "lastVerified": "2026-10-02",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/11%20-%20Dead%20Drop%20-%20Web%20&%20Active%20Directory.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/11%20-%20Dead%20Drop%20-%20Web%20&%20Active%20Directory.md"
     },
     {
       "slug": "tryhackme-12-operation-promotion",
@@ -694,7 +694,7 @@
         "ssh"
       ],
       "lastVerified": "2026-10-04",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/12%20-%20Operation%20Promotion%20-%20Web%20Exploitation%20&%20Linux%20Privilege%20Escalation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/12%20-%20Operation%20Promotion%20-%20Web%20Exploitation%20&%20Linux%20Privilege%20Escalation.md"
     },
     {
       "slug": "tryhackme-13-operation-coldstart",
@@ -725,7 +725,7 @@
         "ssh"
       ],
       "lastVerified": "2026-10-05",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/13%20-%20Operation%20Coldstart%20-%20Web%20&%20Linux.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/13%20-%20Operation%20Coldstart%20-%20Web%20&%20Linux.md"
     },
     {
       "slug": "tryhackme-14-net-sec-challenge",
@@ -749,7 +749,7 @@
         "hydra"
       ],
       "lastVerified": "2026-10-06",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/14%20-%20Net%20Sec%20Challenge%20-%20Network%20Enumeration.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/14%20-%20Net%20Sec%20Challenge%20-%20Network%20Enumeration.md"
     },
     {
       "slug": "tryhackme-15-interceptor",
@@ -776,7 +776,7 @@
         "netcat"
       ],
       "lastVerified": "2026-10-07",
-      "url": "https://github.com/JN13012/Cyber-Write-ups/blob/main/THM/15%20-%20Interceptor%20-%20Web%20Exploitation.md"
+      "url": "https://github.com/JN13012/cyber-writeups/blob/main/THM/15%20-%20Interceptor%20-%20Web%20Exploitation.md"
     }
   ]
 }

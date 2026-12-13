@@ -8,7 +8,7 @@ export const argosSecurityArena: Project = {
   status: 'paused',
   stage: 'POC',
   tracks: ['cyber', 'ia'],
-  // Repo JN13012/Lab_CTF (README: « Atlas Academy »), last commit 2026-10-02; title kept by Jérémie (2026-10-26).
+  // Repo JN13012/lab-ctf (README: « Atlas Academy »), last commit 2026-10-02; title kept by Jérémie (2026-10-26).
   // Separate from Argos (Argos Product Brief v2.4 §4: « cyber range d’entraînement et de benchmark »): never say it is
   // Argos's arena. Positioned first as an AI-agent benchmark platform (Jérémie, 2026-10-26); only the human training UI exists.
   title: 'Argos Security Arena',
@@ -35,7 +35,7 @@ export const argosSecurityArena: Project = {
     { src: arenaPathImg },
   ],
   stack: ['React', 'Tailwind CSS', 'Vitest', 'GitHub Actions'],
-  links: { github: 'https://github.com/JN13012/Lab_CTF' },
+  links: { github: 'https://github.com/JN13012/lab-ctf' },
   facts: [],
   scale: { months: 4, tests: 31 },
 }
